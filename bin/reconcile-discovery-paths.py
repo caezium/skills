@@ -11,6 +11,8 @@ from pathlib import Path
 import shutil
 import subprocess
 
+from skillctl import Skills
+
 
 DEFAULT_REPO = Path(__file__).resolve().parent.parent
 DISCOVERY_DIRS = (".claude/skills", ".cursor/skills", ".agents/skills")
@@ -104,7 +106,8 @@ def main() -> int:
     target_home = args.target_home.resolve()
     lock_path = repo / "skills.lock.json"
     lock = json.loads(lock_path.read_text(encoding="utf-8"))
-    active = canonical_names(repo)
+    owners = Skills(public=repo, home=target_home).owners()
+    active = set(owners)
     retired = retired_names(lock)
     owned = active | retired
     label = args.backup_label or datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
@@ -112,7 +115,7 @@ def main() -> int:
     archived = 0
 
     for name in sorted(active):
-        expected = repo / name
+        expected = owners[name]
         for relative in DISCOVERY_DIRS:
             target = target_home / relative / name
             if exists(target) and not points_to(target, expected):

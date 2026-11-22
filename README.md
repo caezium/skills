@@ -20,6 +20,41 @@ Each skill lives in its own folder with a `SKILL.md` (frontmatter: `name`, `desc
 └── README.md
 ```
 
+## Public and private ownership
+
+`~/skills` is the public repository. `~/private-skills` is a separate private
+Git repository on each machine. Agents discover both through symlinks; private
+copies can explicitly override public skills without changing the website.
+
+Verified public upstream installs may be public by default. Authored, pasted,
+friend-shared, private-source and unclear-source skills default to private and
+stay private until explicitly published. Existing public skills keep their
+classification. Secrets belong outside both repositories.
+
+```sh
+python3 ~/skills/bin/skillctl.py install /path/to/my-skill
+python3 ~/skills/bin/skillctl.py install-github owner/repo --path skills/my-skill --ref <reviewed-ref>
+python3 ~/skills/bin/skillctl.py customize an-existing-public-skill
+python3 ~/skills/bin/skillctl.py finish my-skill -m "Update my-skill: purpose"
+```
+
+`finish` is the completion boundary: after review and validation it commits and
+pushes only the approved package change. Session start never auto-commits dirty
+work. It pulls clean repositories independently and retries only an exact
+previously completed commit. Dirty, staged, diverged or unexpected local work
+pauses that repository; no reset, stash, automatic merge, rebase or force-push.
+
+Private company packages remain pinned to their original private upstream.
+Only source pins live in the private personal repo; package files live in
+`~/.local/share/skills/upstreams/` and require source access on each machine.
+Non-secret private sidecars can live at
+`~/private-skills/overlays/<public-skill>/local.private.md`; link repair creates
+an ignored symlink beside the public skill. Machine-specific credentials stay
+in the local keychain, environment or SSH configuration.
+
+See [install-skill/SKILL.md](install-skill/SKILL.md) for publication and completion
+commands. Merely installing or modifying a skill never approves publication.
+
 ## Skills
 
 ### Planning & Design
@@ -198,30 +233,25 @@ Single-file prompts, dropped into `~/.claude/commands/` or `~/.cursor/commands/`
 - **dialectic-digest** — Generate a dialectic digest. Has no `SKILL.md`; the `dialectic-digest/` folder holds its prompt and example output.
 - **rams** — Run accessibility and visual design review.
 - **ui-skills** — Apply UI skills constraints.
-- **update-skills-map** — Refresh and validate the full installed-skills map; optionally publish its snapshot.
+- **update-skills-map** — Refresh and validate the approved public skills map.
 - **web-interface-guidelines** — Review UI code against Vercel Web Interface Guidelines.
 
 ## Generated skills site
 
-[skills.henryzh.dev](https://skills.henryzh.dev) has two generated views:
-
-- The catalog reads every top-level `SKILL.md` in this repository and provides
-  a detail page for each personal skill.
-- The production map combines that repository with a local snapshot of shared
-  agent, Codex, and plugin skills, then organizes the full installed inventory
-  by use case and shows the recommended idea-to-production sequence.
-
-Refresh the full-machine snapshot and verify the site locally:
+[skills.henryzh.dev](https://skills.henryzh.dev) builds its catalog and inventory
+from `site/publication.json`. Only approved public packages and reviewed public
+external metadata are included. The build verifies public document hashes and
+rejects symlinks. Ignored files, new unclassified directories, private overrides
+and local agent caches cannot enter the site through discovery scans.
 
 ```sh
 bin/update-skills-map.sh
 ```
 
-The standard `install-skill` workflow refreshes the snapshot before its normal
-skill commit. The script never commits or pushes; review the generated diff and
-include it with the related package change. GitHub Actions validates site
-changes on pull requests, rebuilds on every push to `main`, and performs a
-scheduled rebuild each Monday.
+The generated `installed-skills.json` is a public inventory, not a list of
+everything installed on a machine. External metadata is frozen until reviewed;
+`SKILLS_SCAN_ROOTS` no longer enables arbitrary filesystem scans. GitHub Actions
+validates changes and rebuilds the site after main advances.
 
 ## Wiring this into your agents
 
@@ -308,14 +338,27 @@ python3 ~/skills/bin/configure-machine.py --apply
 ~/skills/bin/check-skill-updates.sh --offline
 ```
 
-`configure-machine.py` preserves existing Claude settings, installs the reviewed dangerous-git hook, and changes the session-start repair from Claude-only to every canonical discovery path. Run the same bootstrap after the Studio pulls this repository.
+`configure-machine.py` preserves existing settings, backs them up, installs the
+Claude Git guardrail, adds Claude/Cursor session-start hooks, and chains a public
+Git commit guard that checks staged publication content. Cursor's user hook is
+configured according to its [hooks documentation](https://cursor.com/docs/hooks).
+Codex/T3 uses the global AGENTS.md startup instruction; it is agent-driven rather
+than a native lifecycle hook.
 
-On either machine, use this order:
+On either machine, startup runs:
 
 ```sh
-~/skills/bin/fast-forward-skills.sh
-~/skills/bin/check-skill-updates.sh
-~/skills/bin/sync.sh all
+~/skills/bin/session-start.sh
 ```
 
-The fast-forward helper only updates a clean `main` checkout when the remote is a strict descendant. The checker is read-only and reports source drift, content-hash drift, stale discovery links, and collisions. Review and vendor upstream changes on one machine, commit the package and lock together, then use the same three commands on the other machine. If a real global config already exists on a new machine, merge it into the tracked config before replacing it with a symlink.
+The repositories use `.skill-sync.json` to bind their visibility and GitHub
+identity. GitHub authentication or a repository-scoped SSH deploy key is needed
+for pushes. With a deploy key, private sync checks that the public API returns
+404 and authenticated Git access succeeds; other HTTP failures pause it. Keys
+are machine-local and never stored in either repository.
+
+`bin/sync.sh all` remains offline link repair. `check-skill-updates.sh` checks
+source drift and ownership, including private overrides. Unknown real discovery
+directories are preserved until explicitly reconciled. Upstream advances still
+require review before updating pins; automatic synchronization shares completed
+work and does not adopt unreviewed upstream changes.

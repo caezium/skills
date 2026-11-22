@@ -1,13 +1,14 @@
 // Static site generator for skills.henryzh.dev
-// Parses every <skill>/SKILL.md in the repo root, groups them using the
+// Parses approved public skills from publication.json, groups them using the
 // category headings from README.md, and emits a clean editorial catalog
 // plus a detail page per skill.
 
-import { readFileSync, writeFileSync, readdirSync, statSync, mkdirSync, rmSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import matter from "gray-matter";
 import { marked } from "marked";
+import { approvedSkills, publicInventory } from "./publication.mjs";
 import {
   CATEGORIES,
   PIPELINE,
@@ -24,24 +25,13 @@ const GH_TREE = `${GH}/tree/main`;
 const GH_BLOB = `${GH}/blob/main`;
 const INSTALLED_SNAPSHOT = join(__dirname, "installed-skills.json");
 
-// Directories at repo root that are not skills.
-const NOT_SKILLS = new Set(["site", "bin", "commands", ".git", ".github", "node_modules"]);
-
 // ---------------------------------------------------------------------------
 // Collect skills
 // ---------------------------------------------------------------------------
 function collectSkills() {
   const skills = [];
-  for (const name of readdirSync(REPO)) {
-    if (NOT_SKILLS.has(name) || name.startsWith(".")) continue;
-    const dir = join(REPO, name);
-    if (!statSync(dir).isDirectory()) continue;
-    const skillFile = join(dir, "SKILL.md");
-    if (!existsSync(skillFile)) continue;
-    const raw = readFileSync(skillFile, "utf8");
+  for (const { slug: name, raw, supporting } of approvedSkills(REPO)) {
     const { data, content } = matter(raw);
-    const supporting = readdirSync(dir)
-      .filter((f) => f !== "SKILL.md" && f.endsWith(".md"));
     skills.push({
       slug: name,
       name: data.name || name,
@@ -58,16 +48,10 @@ function collectSkills() {
 }
 
 function loadInstalledSnapshot() {
-  if (!existsSync(INSTALLED_SNAPSHOT)) {
-    return { schemaVersion: 1, updatedAt: null, skills: [] };
-  }
-  try {
-    const snapshot = JSON.parse(readFileSync(INSTALLED_SNAPSHOT, "utf8"));
-    if (!Array.isArray(snapshot.skills)) throw new Error("skills must be an array");
-    return snapshot;
-  } catch (error) {
-    throw new Error(`Invalid installed-skills.json: ${error.message}`);
-  }
+  // A stale or manually edited snapshot cannot add private metadata to a build.
+  const updatedAt = existsSync(INSTALLED_SNAPSHOT)
+    ? JSON.parse(readFileSync(INSTALLED_SNAPSHOT, "utf8")).updatedAt : null;
+  return { schemaVersion: 1, updatedAt, skills: publicInventory(REPO) };
 }
 
 function buildInventory(repoSkills, snapshot) {

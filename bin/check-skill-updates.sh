@@ -142,36 +142,10 @@ if ! python3 "$SCRIPT_DIR/hash-skill-tree.py" --verify-lock "$LOCKFILE" --root "
   attention "canonical skill content differs from the lock; review before updating"
 fi
 
-# A real directory at a canonical skill name shadows the symlinked source of truth.
-while IFS=$'\t' read -r name state; do
-  [ "$state" != "planned-retire" ] || continue
-  [ -f "$REPO/$name/SKILL.md" ] || continue
-  for relative in .claude/skills .cursor/skills .agents/skills; do
-    target="$TARGET_HOME/$relative/$name"
-    if [ -e "$target" ] && [ ! -L "$target" ]; then
-      attention "COLLISION $target is a real path and shadows $REPO/$name"
-    elif [ -L "$target" ]; then
-      resolved="$(readlink "$target")"
-      expected="$REPO/$name/"
-      if [ "$resolved" != "$expected" ] && [ "$resolved" != "$REPO/$name" ]; then
-        attention "DRIFT $target points to $resolved instead of $REPO/$name/"
-      elif [ ! -e "$target" ]; then
-        attention "BROKEN $target -> $resolved"
-      fi
-    else
-      attention "MISSING discovery link $target"
-    fi
-  done
-  legacy_codex="$TARGET_HOME/.codex/skills/$name"
-  if [ -e "$legacy_codex" ] || [ -L "$legacy_codex" ]; then
-    attention "DUPLICATE $legacy_codex shadows the shared-agent copy; archive it with reconcile-discovery-paths.py"
-  fi
-done < <(python3 - "$LOCKFILE" <<'PY'
-import json, sys
-for skill in json.load(open(sys.argv[1], encoding="utf-8"))["skills"]:
-    print(f"{skill['name']}\t{skill['state']}")
-PY
-)
+# Discovery ownership includes private overrides and pinned private upstreams.
+if ! python3 "$SCRIPT_DIR/check-discovery.py"; then
+  attention "discovery paths need reconciliation"
+fi
 
 external_lock="$TARGET_HOME/.agents/.skill-lock.json"
 if [ -f "$external_lock" ]; then

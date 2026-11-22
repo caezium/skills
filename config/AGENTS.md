@@ -32,3 +32,10 @@ Rules:
  - No contrastive "not just X, but Y" structure or its variants ("it's not just X, it's Y", "not only X but also Y"). State the point directly instead of negating one framing to elevate another.
 7. **No compression.** No dropped articles, no strings of abstract nouns where one concrete mechanism explains more. Shortness comes from cutting low-value content (rule 1), never from clipping sentences.
 8. **End with a bottom line only when the answer weighed a real decision.** One plain-prose sentence: the call plus the condition that would flip it. Short factual or confirmation answers just end - no formulaic closer.
+
+# Shared skill storage and completion
+
+- At the start of a Codex/T3 session, run `~/skills/bin/session-start.sh` once if it exists. This is an agent-driven startup instruction; Claude and Cursor have configured hooks. A paused sync must not block unrelated work. Do not infer that a successful hook means both repos synchronized; inspect its status.
+- Use `install-skill` when creating, installing, modifying, or finishing global skills. `~/skills` is public; `~/private-skills` is private. Authored, pasted, friend-shared, private-source, or unclear-source skills default to private. Only verified public upstream installs may be public by default. Existing public classifications remain unchanged unless explicitly reclassified.
+- Keep private skills private until the user explicitly asks to publish that skill. Personal changes to public skills can use `skillctl.py customize` to create a private override. Keep credentials outside both repositories.
+- The user authorizes automatically committing and pushing completed, approved skill changes through `skillctl.py finish`. Run it after inspecting and validating the scoped change; do not ask again for routine sharing. Never commit unfinished work, infer approval from silence, force a sync through conflicts, or publish private material automatically.

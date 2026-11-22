@@ -9,11 +9,14 @@ import json
 import os
 from pathlib import Path
 import shutil
+import shlex
+import subprocess
 
 
 DEFAULT_REPO = Path(__file__).resolve().parent.parent
 SYNC_ALL = "~/skills/bin/sync.sh all"
 SYNC_CLAUDE = "~/skills/bin/sync.sh claude"
+SESSION_SYNC = "~/skills/bin/session-start.sh"
 GUARDRAIL_COMMAND = "~/.claude/hooks/block-dangerous-git.sh"
 
 
@@ -48,12 +51,20 @@ def main() -> int:
     has_sync_all = False
     for entry in session_start:
         for hook in entry.get("hooks", []):
-            if hook.get("command") == SYNC_CLAUDE:
-                hook["command"] = SYNC_ALL
-            if hook.get("command") == SYNC_ALL:
+            if hook.get("command") in {SYNC_CLAUDE, SYNC_ALL}:
+                hook["command"] = SESSION_SYNC
+            if hook.get("command") == SESSION_SYNC:
+                hook["timeout"] = 120
                 has_sync_all = True
     if not has_sync_all:
-        session_start.insert(0, {"hooks": [{"type": "command", "command": SYNC_ALL}]})
+        session_start.insert(0, {"hooks": [{"type": "command", "command": SESSION_SYNC, "timeout": 120}]})
+
+    cursor_path = target_home / ".cursor/hooks.json"
+    cursor = json.loads(cursor_path.read_text()) if cursor_path.exists() else {"version": 1}
+    cursor_start = cursor.setdefault("hooks", {}).setdefault("sessionStart", [])
+    cursor_command = str(repo / "bin/session-start.sh") + " cursor"
+    if not any(h.get("command") == cursor_command for h in cursor_start):
+        cursor_start.append({"command": cursor_command, "timeout": 120})
 
     pre_tool = hooks.setdefault("PreToolUse", [])
     if not isinstance(pre_tool, list):
@@ -73,6 +84,7 @@ def main() -> int:
     if not args.apply:
         print(f"WOULD WRITE {settings_path}")
         print(f"WOULD INSTALL {hook_path}")
+        print(f"WOULD WRITE {cursor_path} and chain the public Git commit guard")
         print("Run again with --apply to configure this machine.")
         return 3
 
@@ -86,6 +98,10 @@ def main() -> int:
         destination = backup_root / ".claude" / "hooks" / hook_path.name
         destination.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(hook_path, destination)
+    if cursor_path.exists():
+        destination = backup_root / ".cursor/hooks.json"
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(cursor_path, destination)
 
     hook_path.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy2(source_hook, hook_path)
@@ -94,8 +110,28 @@ def main() -> int:
     temporary = settings_path.with_name(f"{settings_path.name}.skills-config-tmp")
     temporary.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     os.replace(temporary, settings_path)
+    cursor_path.parent.mkdir(parents=True, exist_ok=True)
+    cursor_path.write_text(json.dumps(cursor, indent=2) + "\n")
+
+    # Chain a pre-existing commit hook instead of replacing its behavior.
+    git_hook = Path(subprocess.check_output(["git", "-C", str(repo), "rev-parse", "--git-path", "hooks/pre-commit"], text=True).strip())
+    if not git_hook.is_absolute():
+        git_hook = repo / git_hook
+    old_hook = git_hook.with_name("pre-commit.before-skills-privacy")
+    marker = "# managed-skills-publication-guard"
+    existing = git_hook.read_text() if git_hook.exists() else ""
+    if marker not in existing:
+        if git_hook.exists():
+            if old_hook.exists():
+                raise SystemExit("previous commit-hook backup exists; reconcile it manually")
+            git_hook.rename(old_hook)
+        git_hook.parent.mkdir(parents=True, exist_ok=True)
+        git_hook.write_text("#!/bin/sh\n" + marker + "\nset -e\n" +
+                           "python3 " + shlex.quote(str(repo / "bin/check-public-index.py")) + "\n" +
+                           "if [ -x " + shlex.quote(str(old_hook)) + " ]; then exec " + shlex.quote(str(old_hook)) + ' "$@"; fi\n')
+        git_hook.chmod(0o755)
     print(f"BACKUP {backup_root}")
-    print(f"RESULT configured {settings_path} and {hook_path}")
+    print(f"RESULT configured Claude, Cursor and public Git guard for {repo}")
     return 0
 
 

@@ -6,6 +6,9 @@ on:
       - "**/SKILL.md"
       - "README.md"
       - "site/**"
+      - "bin/**"
+      - "config/**"
+      - ".skill-sync.json"
       - ".github/workflows/check-site.yml"
       - ".github/workflows/deploy.yml"
   workflow_dispatch:
@@ -32,6 +35,11 @@ jobs:
       - name: Install dependencies
         working-directory: site
         run: npm ci
+
+      - name: Check publication and synchronization
+        run: |
+          python3 bin/check-public-index.py
+          python3 -m unittest discover -s bin -p 'test_*.py'
 
       - name: Build and validate
         working-directory: site

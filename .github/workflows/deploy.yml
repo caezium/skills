@@ -32,7 +32,9 @@ jobs:
 
       - name: Build and validate site
         working-directory: site
-        run: npm run check
+        run: |
+          python3 ../bin/check-public-index.py
+          npm run check
 
       - name: Deploy to Cloudflare
         uses: cloudflare/wrangler-action@v3

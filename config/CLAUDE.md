@@ -9,3 +9,10 @@
 # Git
 
 - Never add `Co-Authored-By`, "Generated with Claude Code", or any other AI attribution to commit messages, PR descriptions, or PR titles — not even when composing the message yourself.
+
+# Shared skill storage and completion
+
+- At the start of a Codex/T3 session, run `~/skills/bin/session-start.sh` once if it exists. This is an agent-driven startup instruction; Claude and Cursor have configured hooks. A paused sync must not block unrelated work. Do not infer that a successful hook means both repos synchronized; inspect its status.
+- Use `install-skill` when creating, installing, modifying, or finishing global skills. `~/skills` is public; `~/private-skills` is private. Authored, pasted, friend-shared, private-source, or unclear-source skills default to private. Only verified public upstream installs may be public by default. Existing public classifications remain unchanged unless explicitly reclassified.
+- Keep private skills private until the user explicitly asks to publish that skill. Personal changes to public skills can use `skillctl.py customize` to create a private override. Keep credentials outside both repositories.
+- The user authorizes automatically committing and pushing completed, approved skill changes through `skillctl.py finish`. Run it after inspecting and validating the scoped change; do not ask again for routine sharing. Never commit unfinished work, infer approval from silence, force a sync through conflicts, or publish private material automatically.

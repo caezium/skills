@@ -1,0 +1,1430 @@
+{
+  "schemaVersion": 1,
+  "skills": {
+    "1-1-prep": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "61dbc5ae40f194ed82e2340209302556a4061a9afc9c00e52711f11d0e5b1333"
+      }
+    },
+    "agents-sdk": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "a05244d3cfb23330daff956ec28a990241f5dbbe489cd7fd6489c8f76bb60877"
+      }
+    },
+    "anthropic-skill-creator": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "cedb0560eb0bd1f98579bc81c89866f1048fb1752cd404d4fc3dcf9e2fe80d94"
+      }
+    },
+    "app-screenshots": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "8ca70213c8c5519d4bdb2bab9344c2bdcb791fb54ab9c30de15307e0c9e296dc"
+      }
+    },
+    "app-store-preflight-compliance": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "71db6b49b9433f42be3a20d8df435b03cc377d556d18dbbd71f22d9e2ec5016e"
+      }
+    },
+    "awesome-design-md": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "7fea7730942361d4f91439f64fc24d4418600a0629b7dea2d73f4d7a4872de1a"
+      }
+    },
+    "baseline-ui": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "fea3322f36d58fdafafce2aef56e4556dd2ac7b20876b7dff7d8be7f25fa597f"
+      }
+    },
+    "blast-radius": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "20a4c8689e7bd695a6aa34da1c7d42b84077fde94db54317287da36071b8298c"
+      }
+    },
+    "brandkit": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "b0c4837e1bd140ca816ae54948754ddd2ac1e2a4d3619363777a80caf00b2ede"
+      }
+    },
+    "bro": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "0fa06d14ff53d0764d456afd836ab21ef6afd07fae04062db5ec9e07ea7a085d"
+      }
+    },
+    "buildspace-ci-cd": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "468046180ad6c1a542b0aae61d089b75c73fb615d17b8e2ede38a9f45900a887"
+      }
+    },
+    "burrow-system-tools": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "bd721d7d1f5e470e7a9ee0842762fb4d68c58fa74b86bc0b25869bc6a2690b5f"
+      }
+    },
+    "chat-adapter-imessage": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "e0410fa9ff353faba70e59ec82eb55a58397cc4e91590af024e5cc79dda1ad06"
+      }
+    },
+    "chatlog": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "cf1414b04c073115aa64a96f7652982f236bd4821ac0f13477f233a97735bb69"
+      }
+    },
+    "clipsmith": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "614942bf43167bf26319cd6169f16ceb74f44bb09b2a1d2b336260cb280723b2"
+      }
+    },
+    "clone-site": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "f233d40de640663e9ef52eb47793047e553c474551d7a27e23086ad6a5a1b55b"
+      }
+    },
+    "cloudflare": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "89bcccbb0b6dc77bec5e348f54a5ed8f1943d6ce56c33231a71fd2cd6bb05714"
+      }
+    },
+    "cloudflare-email-service": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "a62531900a08f9f6c352061d42e8b10a35009f5e1c6f91bbf18752feedad5a79"
+      }
+    },
+    "code-review": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "47f4e52c21694def9c7c11cbfbf891ca35eac7a93e395797515be3c8a409ae50"
+      }
+    },
+    "codebase-design": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2",
+        "DEEPENING.md": "f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1",
+        "DESIGN-IT-TWICE.md": "8e740bf98446dbd4dfdc132ac4346d9a7eedaf93de6a495889171cf7f99f16bd"
+      }
+    },
+    "consult-first": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "1cd68efd5043e8576f5bfacab54ebab9c4d1b4b33404694a15db54eb07bd7083"
+      }
+    },
+    "create-adaptable-composable": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "9d6c8822577020dd62594e7fca4c11feb2be1af36f62d3f190984fe5aae1f6d1"
+      }
+    },
+    "create-design-md": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "adba4fa94a9ca0291811ac26405e8fe15c1a6375743a80971c6f895bb837eeed"
+      }
+    },
+    "create-rule": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "fe8499dfe93edbf8306df70498a7ea3572e0c8b340607137cbc836051520263c"
+      }
+    },
+    "create-skill": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "f98064497c15d557ffaf2c81299f7c514b42c42c209c4f1efdfb0ef8c5dea5ab"
+      }
+    },
+    "create-subagent": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "ab46a80f90cb3810c3182a55b975b13bcf72e00e7fa907cf49fb3a30a02a3922"
+      }
+    },
+    "create-verification-skill": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "75e8abb6b024c968fb6adb7e2aaf820e8898cb5aab423f41fc5325cbe1945dc0"
+      }
+    },
+    "daily-roundup": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "84248acc302b09f1087270635b325cc821010507e39aa5c6f2d0d06f23e09579"
+      }
+    },
+    "dayflow-pull": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "6dd9bb6691eadb74b1bec7505d2c78be57ef76f94bc79d8d81dba392357708bb"
+      }
+    },
+    "dayflow-sync": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "d0be780f0d3d522d3d12695b838e7d4a7441193dc34b8cfe6ab89a081ab3373d"
+      }
+    },
+    "decision-extractor": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "5eabd9f60e79554a1e4d2f203031e1366f129154acfae30e6f88fe7f08b5eb42"
+      }
+    },
+    "defuddle": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "10673a4dc70a0a057612d443243ab7a5aa4abdd4a0fadc3f6eec5fd71ad5a971"
+      }
+    },
+    "design-taste-frontend": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "8ee1fc5e8b88db081d514d84fef715f23a1f5b97cb0b58e1e8d0c9b2ad818119"
+      }
+    },
+    "design-taste-frontend-v1": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae"
+      }
+    },
+    "diagnosing-bugs": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "77f3cf31bc99b2f49af943222526531fcc9fc41d047626d3640e875e85af3e84"
+      }
+    },
+    "digest": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "ebaf3fe14feafebceebaadb6a9d3eead5f6c5b928627469a8c94babb8e024752"
+      }
+    },
+    "domain-modeling": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
+        "ADR-FORMAT.md": "944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0",
+        "CONTEXT-FORMAT.md": "17ab16ce783e4d2801ee52fd9acdf550cbf44de65ae76797a93943bbedf22a13"
+      }
+    },
+    "durable-objects": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "cd6797cb18f3ae8f721dfd2e5cb27b73a0aa8636683f1a38163dab2fd51a8dfb"
+      }
+    },
+    "find-docs": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "d9e869254de90c0f5682f5294374006822ae186b14a215894d9467340be8e592"
+      }
+    },
+    "find-skills": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "c00eeea0e13e74fe4a9d84ba0a8542205a1b736d65f13134fe1a6647eb14976f"
+      }
+    },
+    "fixing-accessibility": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "549261e8a53b53a1a20c0ddbf736821e5fc0876ad82eee76e0efab8e9ee9dadf"
+      }
+    },
+    "fixing-metadata": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "b8315ff95a92dcfa48c33e2b4838a31d9448bd46252aab45726549ce865d6547"
+      }
+    },
+    "fixing-motion-performance": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "0a2d654902bc04263ce68c8c02967ef03f17b482e855360a5463211d99d7baa9"
+      }
+    },
+    "friday": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "3caa3dbb31c8fbe26deb49ce75aa165194b86b1874650dd4a7ea31fbccddb0fd"
+      }
+    },
+    "full-output-enforcement": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "e5bf48b1ae561511439cf71672209a10a88cee0968cc925909ff861dfa0a96a7"
+      }
+    },
+    "git-guardrails-claude-code": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "69b291d655626a01602b998a1836fcb93c058ede68dfafddfd71e87f17074764"
+      }
+    },
+    "gpt-taste": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "2e64c269953f2656c21bf5a0fa6b4568e82fe0c72b36e8f84758e090349966a5"
+      }
+    },
+    "grill-me": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "905d1fd5d95900a19f6f2d3bb2aea47130371a1cc6d1eff64ad4c3470e5a4ec4"
+      }
+    },
+    "grill-with-docs": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "2871e00fcb8d768c5df27d26bf78354100225b77d9ecf25313e597445e0d0a15"
+      }
+    },
+    "grilling": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "10ff989e7498b23b5acb49d5048f11dcd906757d2f79c5cdf8a00001381296f2"
+      }
+    },
+    "handoff": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "37fb3444e1ec611f7e4c5ff8ab07ab1c4070d6a01715790cf9470e7a0a5c5fcf"
+      }
+    },
+    "henry-mode": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "99f6744646ddb827d877766e784718d1694c57923cf21ae1d8fb73cf581a846e"
+      }
+    },
+    "high-end-visual-design": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc"
+      }
+    },
+    "how": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "90b3aa19ed7ae54deab30e5f1661353f2bafa30f48b7cbedadae33d6cb431663"
+      }
+    },
+    "i-have-adhd": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "cae8c063977214b372c6897b7c93ac8faa573214a8635896f767e3bac092adf8"
+      }
+    },
+    "image-to-code": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa"
+      }
+    },
+    "imagegen-frontend-mobile": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "8a33389979f3074fa0926678e266ad2eb9234624472254469fc1ad916b9caa24"
+      }
+    },
+    "imagegen-frontend-web": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "6b5c2256522fdba1e3313eafa3d743b960a7b13ec029d3e6586e04b23327c1f8"
+      }
+    },
+    "imessage": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "193282f18a1f7238ef042967d293495a1d5670812a1b750deeb06103549d9915"
+      }
+    },
+    "implement": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "377d8ce6eea0acef41302a43c26118f899147677808f304b79ba099663ba534a"
+      }
+    },
+    "improve-codebase-architecture": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "05beaea85a9d5ad3f903e5ce858f99a3db2abed8db94fa23ac4f71379b202f49",
+        "HTML-REPORT.md": "581e8bb5a521e46bbda8ca7e19b15948bed882187108092ebb90c62513b77528"
+      }
+    },
+    "improve-ui": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "fa2ac808f6d9dab7bb3620880b014d2c18e227e5b006102856038096e573e69a"
+      }
+    },
+    "industrial-brutalist-ui": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa"
+      }
+    },
+    "install-skill": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "434c4daa9a39863a0de856ffb041b76b19dace41cab3fd78aa27f3a5df30d3f5"
+      }
+    },
+    "interrogate": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "d3ebb399d38352c38f0adf1b66cce179b68d05c2e90d848ebf4aa36d424d6cd9"
+      }
+    },
+    "json-canvas": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "97d1ae0728955c4203922753d5656890e5e4dd371b8306ea11884f9b510f1b85"
+      }
+    },
+    "kaggle-grind": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "75b0361625f6886906525af70051d9c9baa640a6966e196c95ae789bf5363d9d"
+      }
+    },
+    "last30days": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "cad0d0f0459f05692dddf14ec11d6d9ae9e8e5f1b3a1b7ddb132b4fc6967c5fe"
+      }
+    },
+    "loop-me": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "e44d1cc3e760fb86ac42964c2a5f1fcac511715db50fb375f3f7be814de1eaa7"
+      }
+    },
+    "maintain-verification-skill": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "90ece866c52d3eb6ae4c8fa0b17fb2bc86fb0f2cf9a5f7bfc089c6628bf4ffdf"
+      }
+    },
+    "make-interfaces-feel-better": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "c1d508fa7bef8e47ee682b4f214c7a4ed1416b91d05a97285e555bad1c41a23e",
+        "animations.md": "248ad6d995b4a80038c7fec2ec2c4761fdad49738aca070bd3ca727e19a5f2c8",
+        "icons.md": "746601dcf81a322c8ba5cc5730f991496dd94dc63279bc363f781666f84fa6b0",
+        "performance.md": "f1e8b9f22de1081d1d22cd2923fdec4441ff6192082dc6988435310635e76e8f",
+        "surfaces.md": "36d7845774eb331d9889112c5339c80bbe72a342c61dd941372e5e168b9ebf45",
+        "typography.md": "518cae9f0d48d48081cd87739993d76e145c0fe2394bb9f95cbde2b003c44549"
+      }
+    },
+    "migrate-to-skills": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "78c0483cc96ea3dc833f344ed928d425aff0c64cfcb02759fe5efe4a913a5b6b"
+      }
+    },
+    "minimalist-ui": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c"
+      }
+    },
+    "monday": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "9f3168acbabfe3a44ba57c42f1259698e16e0d0a3967ab3e6469cd9867948f94"
+      }
+    },
+    "nib": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "be26004d1bd0fadf9b31fcf628feac483e8b34a095dd3a83cbf491686222d92f"
+      }
+    },
+    "nvidia-kaggle-skill": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "6a5f689f7c1267d6e756ae74c96300e9ee4bc8e07c5c35044d7a1d7022af02a5",
+        "kernel-setup.md": "05cf6396a9da846e80aec8fc9666acc8b35b9016fd4f803f2ab53f691382d860",
+        "kernels.md": "3da4c7ed7003f68d2b7fdc597bc928aba34ee94f5a8d9782d74172cf27a8b785",
+        "research-brief.md": "45f276c183ae6b1d38206adcb2ce799106a9980b5ee65197788a60dd4dbdc87b",
+        "submission.md": "ec2d692c8fcb88f77e3569655b7c5ef1564a22d42b7cbc3f61858bce55f01d66",
+        "writeups.md": "f5a53b2613b8f80ae14c213e9bc0b973bc2eb0c56ed4a2df1f88012a037986a3"
+      }
+    },
+    "obsidian-bases": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "c0037f20926c7d8591cdd040365e4c0e4c0c4146386a506f28f241faee9a27d9"
+      }
+    },
+    "obsidian-cli": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "b54257cdc0e5d04488b35b0c797bfe427b24359f0848d3c73924dcacf8da6358"
+      }
+    },
+    "obsidian-convert": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "1a1a83993f4ec40a6163bf718254c6ccd4e107aec05c531192c3e4b8e714f1b5"
+      }
+    },
+    "obsidian-markdown": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "7ad72e1f0a9081ed325e76b6402ad5de50a00e63e2341fd403a92f147234a007"
+      }
+    },
+    "obsidian-vault": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "7bed1d552aa5e9345e493cd62cb13e65c5d829d153c349afdb2cb91c809fa6c4"
+      }
+    },
+    "photon-cli": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "8ae21002d3be416efd9aff9828d59675422b16cd6625ee2f187c0fe7ee49fbd8",
+        "commands.md": "8571c794bdd6bf12bb955d4dfe0c27cfac57b3a0c1934ee0968de10cd317bf66",
+        "environment.md": "ebd47a8c4a62aa07001ec62162ff0683ce6ee244fcb104d0a45df069a83f75c4",
+        "getting-started.md": "7f5986a2ada5bd11cf3d146e84f54ff98f764a43da7dd815d68a68fc1ba0455c",
+        "spectrum.md": "bda05c8ebddd373ff71fa7d636b9f732d8dcd8706f938d63e2a7120520859a8c",
+        "workflows.md": "b8fbb4a7dbf5402714a97f6f36b7ba6cb92df83301006e4aad13239aecc671fa"
+      }
+    },
+    "playbook": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "4e86371aad2c1732d3b2294bb83797d5df7055d1e19b84a6ac47f730073dafd0"
+      }
+    },
+    "principle-boundary-discipline": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "ab3c690ce361542ca00446b8406f5afd47776f544b8ce06a9ef2eaa2338bde6d"
+      }
+    },
+    "principle-build-the-lever": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "3c7023063fb54923b848eb0d32221585e691cc6bf9b922cd81bf5b0da1b62368"
+      }
+    },
+    "principle-guard-the-context-window": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "fd66013c75fdac4634cf04e92c66b333ae3ae65dc734651c8e5de538a2af48d3"
+      }
+    },
+    "principle-make-operations-idempotent": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "540738217c3da7bf513b9886924ad6a2bc77e58be867f5bd2e1831c74bf2ce70"
+      }
+    },
+    "principle-prove-it-works": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "fda39c4889d42b5cf78502a19c4baba4e3d46ce615d5ce7abee61241cf41a3cd"
+      }
+    },
+    "principle-separate-before-serializing-shared-state": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "5b14fd656441580061f760968c828f3f4ba034242d8fa06b544763efb25e89ee"
+      }
+    },
+    "principle-sequence-verifiable-units": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "cc3bf6e9b51838e5dff6981185405530a9be058c98173a500a0b54e1eaba40c2"
+      }
+    },
+    "principle-type-system-discipline": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "16d720ffddd5f4fc8da102070582bfd35ea0c342a31ee5b9f3926398110926f1"
+      }
+    },
+    "prototype": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "714de632d116bb73f65cdb5a882db15b9369a6713b9a47c0fad827848f0bfbe3",
+        "LOGIC.md": "f61c7d249e786a79ef289018901c348271e1798dd0b0bc5607b5c6f4d4a01ab9",
+        "UI.md": "723211e878acbc7b6ff09755263f3295cde724ba902ff0064da41eed51d45ad3"
+      }
+    },
+    "prune": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "e08b56394efe81684c6bc7901c52845b5dcccf0dca695d763130581aa80a691c",
+        "REFERENCE.md": "3f6d0eb89ce48a9721fbbed01f5354b0c9552291a01e8a055c4f29832a2bc6f1"
+      }
+    },
+    "recall": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "0536f91d62179a5b9c8257f479e8e71cafb1a22efad9f81d0bad2a91a2eab113"
+      }
+    },
+    "recap": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "5525d2efa4ac6f0546d42aa9af8a2744d28e4936cada8183b2b7ea85f4fb297d"
+      }
+    },
+    "redesign-existing-projects": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9"
+      }
+    },
+    "reflect": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "56d825c4f60a0e4200ea7a3f3984e9fc4b1e4b7912622b4e6184fd092cd8e3c1"
+      }
+    },
+    "research": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "985569f15739c713d6784887c3d186d4ef9ac85bec5ad9c068d25bf0739928e4"
+      }
+    },
+    "resolving-merge-conflicts": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "9d8114f8ef0b31f535a265fc05c364bd8cf2e2895a830040e06c22acb11f54b0"
+      }
+    },
+    "sandbox-migrate-to-next": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "0586f041b140fe8073065138dc5638a0198423e353a0ca8aa0738e6e71683b99"
+      }
+    },
+    "sandbox-next": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "fa9b342d9e516bce1a382b7d456d659f2005cfea5ea8848796894cda49675ba2"
+      }
+    },
+    "sandbox-stable": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "6ced225f22f6180edd9490a8eae04b3f3819f3ac4a9d47e8f9677ac040790910"
+      }
+    },
+    "scaffold-exercises": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "75f5c9d771606fb9762f16522efc954df11c324f87148d8ff069bce166257de9"
+      }
+    },
+    "setup-matt-pocock-skills": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "2bcd89e97777cdb705914424e39c97d5db524c8eb4eafac8120778a07774f0ec",
+        "domain.md": "edc6d6131fdffc4b7135704f5262124fc43355c95f61b7399dc5a4db643e28ca",
+        "issue-tracker-github.md": "afd6852a80185217bd28aa5cbe456bef1e85be25be7bd1fba382d5b8ee428325",
+        "issue-tracker-gitlab.md": "ea175f73d193b3f55819c0ed9bbccf6ee0e70ad8f928e3d7607596c53380acd6",
+        "issue-tracker-local.md": "7dcda20a2eb4bdc89b95d1143423c0691309921cadae3132e6424f371030506e",
+        "triage-labels.md": "4f53c9b40ce2651e3611aa090eaedbd6dbc9b71ef8c5f7e65eac0d8263190d0d"
+      }
+    },
+    "shell": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "b354ce28c70af1d5c05bb6bf070a1823fadd470530993ab271a1cfcbe57ad4fe"
+      }
+    },
+    "show-me-your-work": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "f1aaab1d9308b9af96331cd147851574d0b332c1e041016ec815f0ca33bd0660"
+      }
+    },
+    "spectrum": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "0a5efcf42345008c7c6493ae54f63b6fea717598478199840a0ed274d02db541",
+        "best-practices.md": "fd0535f3babd1ee764d67132b11a97f39255104648ef1aad8173b2a33b305eb0",
+        "capability-semantics.md": "7451fec93c937bf92238e916f6e811ce4e41ddd5459a2211950b0efdda471fe5",
+        "content.md": "ed0e8721f13ebcca590dc09c74eb228164e967ea8e048412dda57d7e28116e7c",
+        "custom-events-and-lifecycle.md": "9a235b18b194f87f93b60cd6f9d11b2181e5ce34eec812fa521a057b08096c18",
+        "custom-platforms.md": "e56f390a127abfffb15f20785f571a1f4c32c6a0b5404e0cabfad8cb3277426e",
+        "getting-started.md": "b9315bad8dba9e8ec364ffb975ae80d4878ce769632aae61f39a39a79db5ea63",
+        "messages.md": "129c6d7c8e6a3d65f8bb1a6c89dcc1d66f17e412a5c3eebaa0be59bbd0f3ef8f",
+        "platform-narrowing.md": "5c92b185543411e20fc7ca5d3b30392b96925591faa0066b7c5391186ef19bb9",
+        "reactions-and-replies.md": "86ab9c07c9ed66c924a3d20c0ae9e898d587d6e862415f327c7a57790f43dc9e",
+        "spaces-and-users.md": "b5cb561e3521e31a2baaa2c5a9f890143c4a1559823e56137b081cb6eb5702c8"
+      }
+    },
+    "stats-sync": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "ad104ba6dbdeff77e4d397dbe476e643362b7d046719d3c872f21bf389d098b9"
+      }
+    },
+    "stitch-design-taste": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "46bdb08fee2dded38b6ba0a051230a502d6ac6e4044afd47592cb40c256028b5",
+        "DESIGN.md": "0ab6740c4ebb1966dbceddb823a66d4bf027e960efbd73faca56cbf8370ae2ad"
+      }
+    },
+    "superdesign": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "f782f8776dbf7277cea88d77ea6dfc35bc0437b02a094ef79bbcfc716ef8c567",
+        "INIT.md": "fa40e7c282d2520544167084d21a8b277e13a6ea299058c5021dd793f86c99c7",
+        "SUPERDESIGN.md": "b243e0dba9889115c8b363ebe6e1b3b286b59c54293b76927e78a3febabea610"
+      }
+    },
+    "swarm": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "c23a99bdf72d227eb0b59aa19aefcea18c84d41bf5b9e2b252b19738129a6b32"
+      }
+    },
+    "swiftui-expert-skill": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "9fe4bb06a2b17e74acb4ccfdf9044de593c10c1ecf359dc24ef058000d5b447e"
+      }
+    },
+    "tdd": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "6f2f0d44b1d65b96dda633247dc8d3c09fd8138b9b383f429af7f02037483ab1",
+        "mocking.md": "3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef",
+        "tests.md": "859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a"
+      }
+    },
+    "teach": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "a32df9dcdfc0c4fdc1c98e1ed3940c5f56b84c1aa90ff60346f32b8b53915b43",
+        "GLOSSARY-FORMAT.md": "9b99859ec28437668130d8f2ce5a342938970f8a1ed4fd38c3eab4f4b5fff210",
+        "LEARNING-RECORD-FORMAT.md": "701fa34b6748aa89e6c960ffb815257f481a7d77fb2900f9028f7edf3fdd6052",
+        "MISSION-FORMAT.md": "8cacbb3c0644d3ae0ea4965564797099401a6930a23f7cf462918576587f2418",
+        "RESOURCES-FORMAT.md": "e9cacf34026e11a8d1c8f9de88abe5bcbf654f4ebdb25cae8c0de0d5f48f44ec"
+      }
+    },
+    "technical-writing": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "43f0f165f40eaf686dcbd2bdeb693ffea009fa579835a3ca0ea728e6ff552bbf"
+      }
+    },
+    "throughline": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "25b19cac7c25de294ba8f947c88a7c6cdb19834acd019f1bdaeba8362d79b017"
+      }
+    },
+    "tldraw-offline": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "e4ce14e46a31b7f6ab9ca27370fecec8409123973f583e52e42900d29d87605d",
+        "README.md": "325c7d974f044e26e87b8828bdcf367b963b9a56373aad85784534da80bdf47a"
+      }
+    },
+    "to-spec": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "31dfe64a0542e75ba9b41d2d9fcf03753dd7da6e5e5222a0e0759b1495a18fd1"
+      }
+    },
+    "to-tickets": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "5c9fba69845c2519b9b35b9af42ae5142c21f8ca15ac2123dc2722002c8058ae"
+      }
+    },
+    "triage": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "25040d8d2b8242b90b440575234086e4eb5b1c629f3be371e524d89ee9f90928",
+        "AGENT-BRIEF.md": "7f5f87fed3033df1b06e083c480f3e847b1fbb0647746b8a4c6a50f9f26ef44f",
+        "OUT-OF-SCOPE.md": "1fbf9b432130c6380aa65813b55553cfda150309b27c595e183f8e335b8a190d"
+      }
+    },
+    "typescript-best-practices": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "ef2d620913ccac6699a769d4f5dc8bdac11f7270f2d52fdd5bf2a96dc4aadf97"
+      }
+    },
+    "ui-skills-root": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "d4e1033f910467164a9cd3931277c1b309cb87c6d23cb5f184a65bfdf92b1c9c"
+      }
+    },
+    "update-cursor-settings": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "c6167084385853d1ef001955f411d9929249b9bd5d1a599b31f46d232d72fe2d"
+      }
+    },
+    "vault-resync": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "47c9fbf0bd4a95707db7a3067bf29df9eccfd4a814923e6923679384da1e067c"
+      }
+    },
+    "vista-dashboard": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "94d036c65946da791899434013902f89276cc575a9910a5e7ee5d847e36a2fef"
+      }
+    },
+    "vue-best-practices": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "05b373713e6bbd216fb3ee9709289b68bcdeb9eac8ffea477e35bdbd8e0f9acd"
+      }
+    },
+    "vue-debug-guides": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "c39cee74b0b6a4a8f7e50447ae9fd7494c80e86f50dc75753620e2ebeae22c3f"
+      }
+    },
+    "vue-jsx-best-practices": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "bd3487c0d6217ecdd0604fee84454f51d4b8db0c333921378eccd495be8a0fcc"
+      }
+    },
+    "vue-options-api-best-practices": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "fd0a8c9e698a5d0413290f5c8e934f8ddd8c3db68ea5c2bd352a749b85744ea8"
+      }
+    },
+    "vue-pinia-best-practices": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "70c5fae1e97d1df1d7a1207ad1df606d0c7375855f0c1cb0c9c94351931ab862"
+      }
+    },
+    "vue-router-best-practices": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "33889faf631e80bf112a096dfe3e76029447f05f99d6d5c0aea2daddff186d7c"
+      }
+    },
+    "vue-testing-best-practices": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "376fd21d6adfd37f7d102fa17ca099abddef16943389f37588405b013cef23b8"
+      }
+    },
+    "wayfinder": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "6c845229a05cfacb2ffb0cfae7e4baafd7eb10d51f844bdf0df53196ea5f323e"
+      }
+    },
+    "web-perf": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "94c5cb37766676a8321a82861d2ac1072d3dd0ef612f0c946792014ad48fb0c2"
+      }
+    },
+    "week-prep": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "1ba5ff25859aa3d90a529d9daecaa3be4f688e15c58017fc52f826d66e5d6309"
+      }
+    },
+    "why": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "f02730bf1bbce188a63d6bf5676725263a8efff88d60fe95472b54e533f7aea7"
+      }
+    },
+    "wizard": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "bdf31d48211ea559878f95a4f344aeabf8d85897488ba564382bab0b000daac1"
+      }
+    },
+    "workers-best-practices": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "099432ff265ff6080327ef0b392c118b835d2a5bda98a7de07e1afd115ed6458"
+      }
+    },
+    "wrangler": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "42abe11ba6c0cb0c135deed1d591d844838fe0b61fc8c6d675a832435508a61b"
+      }
+    },
+    "writing-for-agents": {
+      "basis": "existing-public",
+      "files": {
+        "SKILL.md": "551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a",
+        "SKILL-MECHANICS.md": "c768e6307c7c10728c401c213f2c4ba71c542127eeb7ad2956aabd15a0fa0059"
+      }
+    }
+  },
+  "external": [
+    {
+      "name": "alphaxiv-paper-lookup",
+      "description": "Look up any arxiv paper on alphaxiv.org to get a structured AI-generated overview.",
+      "sources": [
+        "codex"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "art-skill-maker",
+      "description": "Create reusable Codex art and illustration skills from reference images, existing art-skill repositories, avatar IPs, style notes, or successful prompts.",
+      "sources": [
+        "codex"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "atlas",
+      "description": "macOS-only AppleScript control for the ChatGPT Atlas desktop app.",
+      "sources": [
+        "codex"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "chiken-emote-illustrations",
+      "description": "Generate soft hand-drawn Chiken avatar emotes, reaction stickers, article illustrations, concept visuals, shot lists, prompts, and edits that should use the supplied round cream chicken character instead of a generic mascot.",
+      "sources": [
+        "codex"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "computer-use",
+      "description": "Control local Mac apps through Computer Use for tasks that require reading or operating app UI.",
+      "sources": [
+        "plugin"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "control-chrome",
+      "description": "Control the user's Chrome browser for tasks that depend on existing Chrome state: tabs, logged-in sessions, or extensions.",
+      "sources": [
+        "plugin"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "control-in-app-browser",
+      "description": "Control the in-app Browser for opening, navigating, inspecting visible or interactive page state, clicking, typing, screenshots, and local web testing.",
+      "sources": [
+        "plugin"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "create-pr",
+      "description": "Create or update a pull request for the current branch.",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "documents",
+      "description": "Create, edit, redline, and comment on `.docx`, Word, and Google Docs-targeted document artifacts inside the container, with a strict render-and-verify workflow.",
+      "sources": [
+        "plugin"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "excel-live-control",
+      "description": "Control an open or active Microsoft Excel workbook through the ChatGPT add-in or connected session.",
+      "sources": [
+        "plugin"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "figma",
+      "description": "Use the Figma MCP server to fetch design context, screenshots, variables, and assets from Figma, and to translate Figma nodes into production code.",
+      "sources": [
+        "codex"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "henry-avatar-illustrations",
+      "description": "Generate white-background article illustrations, concept diagrams, and visual metaphors featuring Henry's soft pixel-art chicken avatar.",
+      "sources": [
+        "codex"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "imagegen",
+      "description": "Use when the user asks to generate or edit images via the OpenAI Image API (for example: generate image, edit/inpaint/mask, background removal or replacement, transparent background, product shots, concept art, covers, or batch variants); run the bundled CLI...",
+      "sources": [
+        "codex"
+      ],
+      "copies": 2,
+      "basis": "existing-public"
+    },
+    {
+      "name": "jupyter-notebook",
+      "description": "Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) for experiments, explorations, or tutorials; prefer the bundled templates and run the helper script `new_notebook.py` to generate a clean starting notebook.",
+      "sources": [
+        "codex"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-approval",
+      "description": "飞书审批：查询和处理审批待办/已办/实例，搜索可发起审批定义、查看定义详情并发起原生审批实例。当用户要处理审批任务、查看审批实例、搜索或发起审批时使用。审批待办不是飞书任务；非审批类待办走 lark-task。不负责创建审批定义；三方审批定义不走原生提单。",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-apps",
+      "description": "妙搭（Spark/Miaoda）应用开发与托管：应用创建、本地全栈开发、云端生成迭代、创意设计（UI mockup / 可交互原型 / 线框图 / 落地页 / 仪表盘 / 幻灯片 deck / 视觉探索）、AI相关能力和飞书平台能力或者其他外部能力集成、日志/Trace/监控指标/PV/UV 查询、环境变量管理、应用协作者与协作权限设置、应用角色与成员管理、自动化触发器（定时/记录变更/Webhook/飞书审批）。当用户要开发/新建一个系统·工具·平台·应用，或要本地开发 / 云端开发 / 修改 / 部署 / 发布 / 上线 /...",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-attendance",
+      "description": "飞书考勤打卡：查询自己的考勤打卡记录",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-base",
+      "description": "飞书多维表格（Base）操作：建表、字段、记录、视图、统计、公式/lookup、表单、仪表盘、应用模式（BaseApp/AppMode 页面与组件）、Workspace 目录、workflow、角色权限、模板中心（多维表格模板分类/列表/搜索）；遇到 Base/多维表格/bitable、BaseApp/AppMode、/base/ 或 /app/ 链接时使用。BaseApp 不走 lark-apps；文件导入/导出转 lark-drive，认证/授权转 lark-shared。",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-calendar",
+      "description": "飞书日历：管理日历日程和会议室。查看/搜索日程、创建/更新日程、管理参会人、查询忙闲和推荐时段、预定会议室。当用户需要查看日程安排、创建/修改会议、查询/预定会议室时使用。不负责：查询过去的视频会议记录（走 lark-meeting）、待办任务（走 lark-task）。",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-contact",
+      "description": "飞书 / Lark 通讯录:按姓名 / 邮箱解析成 open_id,或按 open_id 反查姓名 / 部门 / 邮箱 / 联系方式 / 个人状态 / 签名,以及按关键词搜索当前用户可见的机器人 / 智能体(agent)。当用户提到一个名字要下一步发消息 / 排日程,或拿到 open_id 想查具体信息时使用。不负责部门树遍历、按部门列员工、组织架构图,这类需求走原生 OpenAPI。",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-doc",
+      "description": "飞书云文档（Docx / Wiki）内容操作：读取、创建、编辑文档，插入或下载图片附件，以及操作思维笔记。用户提供文档 URL/token（包括 doubao.com 的 /docx/、/wiki/）时使用；按 URL 路径/token 而非域名路由。文档内嵌资源按读取参考中的统一规则分流。独立评论操作走 lark-drive；随正文读取评论使用 docs +fetch。表格或 Base 内部数据操作不在本 skill。",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-drive",
+      "description": "飞书云空间（云盘/云存储）：管理 Drive 文件和文件夹，包含上传/下载、创建文件夹、复制/移动/删除、查看元数据、查询权限设置、评论/权限/订阅、标题、版本、飞书文档密级标签（secure labels）和本地文件导入。用户需要整理云盘目录、处理云空间资源 URL/token、判断链接类型/真实 token/标题，或导入 Word/Markdown/Excel/CSV/PPTX/.base 为 docx/sheet/bitable/slides 时使用；doubao.com 云空间 URL/token 也按资源路径和 token 路由，不回退...",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-event",
+      "description": "Lark/Feishu real-time event listening / subscribing / consuming: stream events as NDJSON via `lark-cli event consume <EventKey>` (covers IM messages/reactions/chat changes, Approval status changes, Task updates, VC meeting started/joined/ended, Minutes generated, Whiteboard...",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-im",
+      "description": "飞书即时通讯：收发消息和管理群聊。发送和回复消息、搜索聊天记录、管理群聊成员、上传下载图片和文件、管理表情回复、发送应用内/短信/电话加急、发送和处理交互卡片（Interactive Card）、监听卡片按钮回调（card.action.trigger）。当用户需要发消息、查看或搜索聊天记录、下载聊天中的文件、查看群成员、搜索群、创建群聊或话题群、管理标记数据、管理 Feed 置顶（添加/移除/查询置顶会话）、管理标签数据、处理卡片回调时使用。",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-mail",
+      "description": "飞书邮箱：Use when user mentions 起草邮件、写邮件、草稿、发送/回复/转发邮件、查阅邮件、看邮件、搜索邮件、邮件文件夹、邮件标签、邮件联系人、监听新邮件、邮件收信规则等；use for mail/email intent only.",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-markdown",
+      "description": "飞书 Markdown：查看、创建、上传、编辑和比较 Markdown 文件。当用户需要创建或编辑 Markdown 文件、读取、修改、局部 patch 或比较差异时使用。不负责将 Markdown 导入为飞书在线文档，也不负责文件搜索、权限、评论、移动、删除等云空间管理操作。",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-meeting",
+      "description": "飞书视频会议：查询会议记录与会议产物(纪要/逐字稿/妙记)、妙记搜索/上传/下载/编辑、机器人参与会议；查询进行中的会议、实时会议内容(发言/聊天/共享文档)问答(会上/会里)、发送会中聊天/表情；基于 meeting_id、meeting_no、event_id、note_id、minute_token、vc-node-id 或妙记 URL 查询相关信息。预约会议、忙闲和会议室管理走 lark-calendar。",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-minutes",
+      "description": "仅当用户或上游配置显式指定 lark-minutes 时使用，相关请求统一交由 lark-meeting 技能处理。",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-note",
+      "description": "仅当用户或上游配置显式指定 lark-note 时使用，相关请求统一交由 lark-meeting 技能处理。",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-okr",
+      "description": "飞书 OKR：管理目标与关键结果。查看和编辑 OKR 周期、目标、关键结果、对齐关系、量化指标和进展记录。当用户需要查看或创建 OKR、管理目标和关键结果、查看对齐关系时使用。不负责：待办任务管理（lark-task）、日程/会议安排（lark-calendar）、绩效评估",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-openapi-explorer",
+      "description": "飞书/Lark 原生 OpenAPI 探索：从官方文档库中挖掘未经 CLI 封装的原生 OpenAPI 接口。当用户的需求无法被现有 lark-* skill 或 lark-cli 已注册命令满足，需要查找并调用原生飞书 OpenAPI 时使用。",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-shared",
+      "description": "Use for lark-cli setup/auth tasks: auth login/status/logout, user vs bot identity, business-domain permissions (--domain, including all/docs/drive), missing scopes, revoking authorization, or handling _notice JSON.",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-sheets",
+      "description": "飞书电子表格：创建和操作电子表格。支持创建表格、管理工作表与行列结构（增删/合并/调整尺寸/隐藏/冻结）、读写单元格（值/公式/样式/批注/单元格图片）、查找替换、多操作批量更新，以及图表、透视表、条件格式、筛选器、迷你图、浮动图片等对象的创建与维护。当用户需要创建电子表格、管理工作表、批量读写或编辑数据、统计汇总与可视化、表格美化、公式计算（含 Excel 公式迁移）、金融/财务建模（DCF、三张表、预算、Sensitivity 等）等任务时使用。若用户是想按名称或关键词搜索云空间（云盘/云存储）里的表格文件，请改用 lark-drive 的...",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-skill-maker",
+      "description": "创建 lark-cli 的自定义 Skill。当用户需要把飞书 API 操作封装成可复用的 Skill（包装原子 API 或编排多步流程）时使用。",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-slides",
+      "description": "飞书幻灯片：创建和编辑幻灯片。创建演示文稿、读取幻灯片内容、管理幻灯片页面（创建、删除、读取、局部替换）。当用户需要创建或编辑幻灯片、读取或修改单个页面时使用。当用户给出 doubao.com 的 /slides/ URL/token 时，也应直接使用本 skill，不要因为域名不是飞书而回退到 WebFetch；路由依据是 URL 路径模式和 token，而不是域名。不负责：云文档内容编辑（走 lark-doc）、云文档里的独立画板对象（走 lark-whiteboard）、上传或下载普通文件（走 lark-drive）。",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-task",
+      "description": "飞书任务：管理任务、清单和任务智能体。创建待办任务、查看和更新任务状态、拆分子任务、组织任务清单、分配协作成员、上传任务附件、注册或注销任务智能体、更新任务智能体的主页数据、写入智能体任务记录。当用户需要创建待办事项、查看任务列表、跟踪任务进度、管理项目清单或给他人分配任务、为任务上传附件文件、注册注销任务智能体、更新智能体主页数据、写入任务记录时使用。",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-vc",
+      "description": "仅当用户或上游配置显式指定 lark-vc 时使用，相关请求统一交由 lark-meeting 技能处理。",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-vc-agent",
+      "description": "仅当用户或上游配置显式指定 lark-vc-agent 时使用，相关请求统一交由 lark-meeting 技能处理。",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-whiteboard",
+      "description": "飞书画板：查询和编辑飞书云文档中的画板。支持导出画板为预览图片、导出原始节点结构、使用多种格式更新画板内容。",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-wiki",
+      "description": "飞书知识库：管理知识空间、空间成员和文档节点。创建和查询知识空间、查看和管理空间成员、管理节点层级结构、在知识库中组织文档和快捷方式。当用户需要在知识库中查找或创建文档、浏览知识空间结构、查看或管理空间成员、移动或复制节点时使用。当用户给出 doubao.com 的 /wiki/ URL/token 时，也应直接使用本 skill，不要因为域名不是飞书而回退到 WebFetch；路由依据是 URL 路径模式和 token，而不是域名。不负责：上传文件到知识库节点下（走 lark-drive）、编辑文档/表格/Base 内容（走 lark-doc...",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-workflow-meeting-summary",
+      "description": "会议纪要整理工作流：汇总指定时间范围内的会议纪要并生成结构化报告。当用户需要整理会议纪要、生成会议周报、回顾一段时间内的会议内容时使用。",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "lark-workflow-standup-report",
+      "description": "日程待办摘要：编排 calendar +agenda 和 task +get-my-tasks，生成指定日期的日程与未完成任务摘要。适用于了解今天/明天/本周的安排。",
+      "sources": [
+        "shared"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "linear",
+      "description": "Manage issues, projects & team workflows in Linear.",
+      "sources": [
+        "codex"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "llm-council",
+      "description": "Run a high-stakes question, idea, or decision through a council of 5 AI advisors who analyze independently, peer-review anonymously, and synthesize a final verdict.",
+      "sources": [
+        "codex"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "openai-docs",
+      "description": "Use for Codex models/pricing, scheduled tasks, skills, settings, setup, troubleshooting, customization, automations, and self-knowledge—including 'you,' 'your,' 'this app,' or 'this coding agent' when they refer to Codex—and for OpenAI APIs/products and ChatGPT Work.",
+      "sources": [
+        "codex"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "pdf",
+      "description": "Use when tasks involve reading, creating, or reviewing PDF files where rendering and layout matter; prefer visual checks by rendering pages (Poppler) and use Python tools such as `reportlab`, `pdfplumber`, and `pypdf` for generation and extraction.",
+      "sources": [
+        "codex",
+        "plugin"
+      ],
+      "copies": 2,
+      "basis": "existing-public"
+    },
+    {
+      "name": "playwright",
+      "description": "Use when the task requires automating a real browser from the terminal (navigation, form filling, snapshots, screenshots, data extraction, UI-flow debugging) via `playwright-cli` or the bundled wrapper script.",
+      "sources": [
+        "codex"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "plugin-creator",
+      "description": "Create and scaffold plugin directories for Codex with a required `.codex-plugin/plugin.json`, optional plugin folders/files, valid manifest defaults, and personal-marketplace entries by default.",
+      "sources": [
+        "codex"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "Presentations",
+      "description": "Create or edit PowerPoint or Google Slides decks",
+      "sources": [
+        "plugin"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "review-agent",
+      "description": "Perform a read-only, defect-first review of a specified code change and return every actionable finding.",
+      "sources": [
+        "codex"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "screenshot",
+      "description": "Use when the user explicitly asks for a desktop or system screenshot (full screen, specific app or window, or a pixel region), or when tool-specific capture capabilities are unavailable and an OS-level capture is needed.",
+      "sources": [
+        "codex"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "sites-building",
+      "description": "Use Sites to build websites, including landing pages, portfolios, dashboards, portals, trackers, hubs, and internal tools.",
+      "sources": [
+        "plugin"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "sites-hosting",
+      "description": "Host websites with Sites.",
+      "sources": [
+        "plugin"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "skill-creator",
+      "description": "Guide for creating effective skills.",
+      "sources": [
+        "codex"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "skill-installer",
+      "description": "Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path.",
+      "sources": [
+        "codex"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "Spreadsheets",
+      "description": "Create, edit, analyze, and verify standalone spreadsheet files or Google Sheets-ready workbooks, including .xlsx, .xls, .csv, and .tsv.",
+      "sources": [
+        "plugin"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "template-creator",
+      "description": "Create or update a reusable personal Codex artifact-template skill.",
+      "sources": [
+        "plugin"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "visualize",
+      "description": "Create visualizations and interactive tools in conversation.",
+      "sources": [
+        "plugin"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    },
+    {
+      "name": "yeet",
+      "description": "Use only when the user explicitly asks to stage, commit, push, and open a GitHub pull request in one flow using the GitHub CLI (`gh`).",
+      "sources": [
+        "codex"
+      ],
+      "copies": 1,
+      "basis": "existing-public"
+    }
+  ]
+}

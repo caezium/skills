@@ -1,181 +1,114 @@
 ---
 name: install-skill
-description: Install a freshly authored skill into ~/skills/ (the source-of-truth repo), record its provenance, validate it, and symlink it into active agent directories. Use after creating a SKILL.md, when finishing an anthropic-skill-creator session, or when the user says "install this skill", "wire it up", "register the skill", or "add it to my repo".
+description: Install, update, or finish agent skills with private-by-default provenance rules, public/private repositories, and automatic sharing of completed approved changes across machines. Use after authoring a skill or when the user asks to install or update one.
 ---
 
-# Install Skill
+# Install and finish a skill
 
-Wires a newly authored skill into the user's personal skills repo at `~/skills/`, links it into Claude Code, Cursor, and shared-agent discovery for Codex, and prepares it for review in [caezium/skills](https://github.com/caezium/skills).
+Use `~/skills/bin/skillctl.py`. Agent discovery combines `~/skills` (public) and
+`~/private-skills` (private). Private skills are never stored inside the public
+checkout. A public source URL does not make an authored or modified private
+package public.
 
-The user's setup uses **`~/skills/` as the single source of truth**. Agent directories (`~/.claude/skills/`, `~/.cursor/skills/`, and `~/.agents/skills/`) hold only symlinks pointing back here. Never copy a canonical skill into the agent directories — always symlink.
+## Choose ownership before writing
 
-## Where things live
+- A skill installed directly from a verified **public upstream repository** may
+  be public by default. Preserve its source pin, license, and attribution. Use
+  `install-github`; it verifies visibility through GitHub rather than guessing
+  from a URL. Review the upstream instructions before installing them.
+- Authored here, pasted, sent by a friend, downloaded without clear public
+  provenance, or otherwise unclear: **private by default**. “Found online” alone
+  is not proof of a public upstream. Use `install`.
+- A **private upstream repository** stays the source of truth. `install-github`
+  records a pin in the private repo and installs its package into an external
+  cache; it does not republish the company's files in either personal repo.
+- Existing public skills retain their classification. For personal or sensitive
+  edits to one, use `customize` before editing. It creates a private override
+  while retaining the public version for the website.
+- Credentials, SSH keys, tokens and `.env` files stay outside **both** Git repos.
+  Non-secret private configuration can be shared in the private repo.
 
-| Location | Role |
-|---|---|
-| `~/skills/<name>/SKILL.md` | Source of truth — git-tracked, pushed to caezium/skills |
-| `~/skills/commands/<name>.md` | Source of truth for single-file slash commands |
-| `~/skills/skills.lock.json` | Source pin, content digest, update policy, and reviewed local overlays |
-| `~/skills/bin/sync.sh` | Symlinks `~/skills/*` into Claude, Cursor, and shared-agent discovery paths |
-| `~/.claude/skills/<name>` | Symlink → `~/skills/<name>/` |
-| `~/.cursor/skills/<name>` | Symlink → `~/skills/<name>/` |
-| `~/.agents/skills/<name>` | Symlink → `~/skills/<name>/` for Codex and other shared agents |
-
-## Install workflow
-
-### Step 1 — Validate
-
-Before placing anything, confirm:
-
-- [ ] Name is lowercase, hyphens-only, ≤ 64 chars (e.g. `code-review`, not `Code_Review`)
-- [ ] Directory name and the `name:` field in frontmatter match exactly
-- [ ] `SKILL.md` has frontmatter with both `name:` and `description:`
-- [ ] Description is in third person, includes WHAT + WHEN trigger terms
-- [ ] No naming collision:
+## Install or customize
 
 ```sh
-ls ~/skills/ | grep -i <skill-name>
+# Authored, pasted, friend-shared, or uncertain source: private.
+python3 ~/skills/bin/skillctl.py install /path/to/reviewed/my-skill
+
+# GitHub source: checked public -> public; private -> original upstream cache.
+python3 ~/skills/bin/skillctl.py install-github owner/repo --path skills/my-skill --ref <reviewed-ref>
+
+# Personal changes to an existing public skill: private override.
+python3 ~/skills/bin/skillctl.py customize my-skill
 ```
 
-If collision: rename, merge, or stop and ask.
+Folder and frontmatter names must match. Inspect the whole package, including
+scripts and referenced files. Keep original attribution and license files.
+Do not install credentials or overwrite real directories in discovery paths.
+An ambiguous name collision requires deciding the intended owner; never delete
+an unknown install just to silence a warning.
 
-### Step 2 — Place in `~/skills/`
+## Complete and share automatically
 
-If authored in a temp/working directory:
+When the user-approved skill work is complete, inspect the diff, validate its
+behavior at the appropriate scale, then run this **without asking again for a
+routine commit/push**:
 
 ```sh
-mv <source-path> ~/skills/<skill-name>/
+python3 ~/skills/bin/skillctl.py finish my-skill -m "Update my-skill: describe the change"
+# A private configuration sidecar uses the same completion boundary.
+python3 ~/skills/bin/skillctl.py finish my-skill --overlay -m "Update private my-skill configuration"
 ```
 
-If authored directly at `~/skills/<skill-name>/`, skip this.
+The user has authorized automatic sharing of **completed, approved changes**.
+Drafts, unresolved directions, unfinished experiments and unreviewed upstream
+updates are not complete. Do not run `finish` for those, and never replace it
+with `git add .` or an indiscriminate auto-commit hook.
 
-**Single-file slash commands** (no SKILL.md, just one `.md` with frontmatter) go under `~/skills/commands/` instead:
+`finish` validates the package, checks the destination's visibility, commits
+only the named package and its metadata, and pushes. For public skills it also
+updates the approved publication hashes, existing provenance digest, and public
+inventory, then validates the website. It refuses unrelated edits, staged work,
+non-main branches, unexpected commits and divergence. Leave those states intact
+and explain what needs reconciliation; do not stash, reset, force-push or merge
+unrelated work merely to get synchronization running.
+
+If the commit succeeds but the push fails, session startup can retry that exact
+recorded commit. It never treats arbitrary unpushed commits as approved.
+
+## Publish only on explicit request
+
+Private remains private until the user explicitly requests publication. A
+request to install, sync, improve, or use a skill is not publication approval.
 
 ```sh
-mv <name>.md ~/skills/commands/
+# Only after explicit approval to publish this particular skill.
+python3 ~/skills/bin/skillctl.py publish my-skill --approved
+# Inspect the prepared public copy and metadata, then finish each copy.
+python3 ~/skills/bin/skillctl.py finish my-skill --public -m "Publish my-skill: purpose"
+python3 ~/skills/bin/skillctl.py finish my-skill -m "Record public copy of my-skill"
 ```
 
-### Step 3 — Sync to active agents
+The private copy remains available as the working override. Never publish
+company-owned private upstream packages through this flow.
+
+## Synchronization and discovery
 
 ```sh
+# Network sync: clean repositories fast-forward independently, then repair links.
+~/skills/bin/session-start.sh
+# Offline link repair only.
 ~/skills/bin/sync.sh all
 ```
 
-Subcommands: `claude`, `cursor`, `agents`, or `all`. Idempotent — replaces existing symlinks and treats a real-directory collision as a hard error that must be preserved and reconciled first.
+Claude and Cursor use session-start hooks. Codex/T3 uses its global AGENTS.md
+startup instruction; this is agent-driven, not a native Codex lifecycle hook.
+Private upstream cache misses require access to the original repository on that
+machine. Sync is not an upstream auto-updater: it reproduces reviewed pins.
 
-After sync, verify:
+The public website and inventory read `site/publication.json`, never the user's
+runtime skill directories. Do not add a private skill's name, description,
+source, or configuration to that public manifest. Existing external public
+inventory metadata is intentionally frozen until explicitly reviewed.
 
-```sh
-ls -la ~/.claude/skills/<skill-name>   # should show -> /Users/henry/skills/<skill-name>/
-ls -la ~/.cursor/skills/<skill-name>
-ls -la ~/.agents/skills/<skill-name>
-```
-
-### Step 4 — Update and validate provenance
-
-Add or update the skill's record in `skills.lock.json`. For a personal skill,
-use the helper so the content digest and record shape cannot drift:
-
-```sh
-python3 ~/skills/bin/record-skill-state.py record \
-  --name <skill-name> \
-  --kind custom \
-  --update-policy personal-repo \
-  --notes "<purpose and ownership>"
-```
-
-For a vendored package, also pass `--source-id`, `--source-root`, and
-`--source-path`; use `--overlay` once per intentional local change. Pin the
-reviewed source with the helper's `pin-source` command, then validate both the
-lock and every package before committing:
-
-```sh
-python3 ~/skills/bin/validate-skills-lock.py \
-  ~/skills/skills.lock.json \
-  --schema ~/skills/schema/skills-lock.schema.json
-python3 ~/skills/bin/validate-skill-tree.py --root ~/skills
-python3 ~/skills/bin/hash-skill-tree.py \
-  --verify-lock ~/skills/skills.lock.json \
-  --root ~/skills
-```
-
-Do not change a source pin merely to silence drift: inspect the upstream diff,
-refresh the complete package, reapply reviewed overlays, and update the pin and
-content digest together.
-
-### Step 5 — Refresh the published skills map
-
-Refresh the full-machine inventory before committing. The script deduplicates
-personal, shared-agent, Codex, and plugin skills, then builds and validates the
-HTML site locally:
-
-```sh
-~/skills/bin/update-skills-map.sh
-```
-
-Include `site/installed-skills.json` in the same commit when it changed. The
-site deployment workflow rebuilds the repository catalog and the installed
-skills map after the push.
-
-### Step 6 — Commit for review
-
-```sh
-cd ~/skills
-git add <skill-name>/ skills.lock.json site/installed-skills.json
-git commit -m "Add <skill-name>: <one-line purpose>"
-```
-
-Commit message conventions:
-- **New skill:** `Add <skill-name>: <one-line purpose>`
-- **Edit existing:** `Update <skill-name>: <what changed>`
-- **Remove:** `Remove <skill-name>: <why>`
-- **Slash command:** `Add /<name> command` or `Update /<name> command`
-
-Show the staged diff before committing. Push or merge only when the user
-explicitly asks for that external action. Use a short-lived branch and a PR for
-vendored upstream updates so the package diff, overlay rebase, source pin, and
-content hash can be reviewed together; a scheduled freshness issue is never
-authority to merge an update.
-
-### Step 7 — Confirm pickup
-
-In a **fresh** Claude Code, Codex/T3, or Cursor session, the skill should appear in the available-skills list. Skills load at session start; runtime additions don't auto-register. Tell the user to restart their session if it is not showing.
-
-## Common gotchas
-
-- **Symlink already points to `~/.agents/skills/<name>`.** That's the legacy npx-install path. `sync.sh` will replace it — `~/skills/` is now the canonical home. Confirm with the user before clobbering if the existing version differs meaningfully.
-- **Real directory at the target.** `sync.sh` refuses to overwrite a real directory in any discovery path. Inspect and compare it, preserve it outside discovery, then choose exactly one owner for the global name before syncing. Never delete an unknown real directory just to make the warning disappear.
-- **Embedded `.git/` in the skill folder.** If the skill came from a cloned or npx-installed source, it may have its own `.git/`. Build the reviewed package from a separate source checkout while excluding `.git`; never delete unresolved source metadata merely to make Git accept the package. For example:
-
-  ```sh
-  rsync -a --exclude=.git/ <reviewed-source>/ ~/skills/<skill-name>/
-  ```
-
-- **Frontmatter typos.** A missing or malformed `---` block makes the skill invisible to the agent. Quick check:
-
-  ```sh
-  head -5 ~/skills/<skill-name>/SKILL.md
-  ```
-
-- **Skill not picked up after restart.** Confirm the symlink resolves (`readlink ~/.claude/skills/<name>`), confirm frontmatter parses, and check `~/.claude/settings.json` doesn't disable skill loading.
-
-## When NOT to install here
-
-Skip `~/skills/` (and use a project-local location instead) when:
-
-- The skill is one-off for a single project → put it in that project's `.claude/skills/` or `.cursor/skills/`
-- The skill contains secrets, API keys, or private paths — caezium/skills is **public**
-- The skill duplicates existing functionality — search `~/skills/` first; consider editing the existing one
-
-## Quick reference
-
-For an already-validated skill folder at `~/skills/<name>/`:
-
-```sh
-python3 ~/skills/bin/record-skill-state.py record --name <name> \
-  --kind custom --update-policy personal-repo --notes "<purpose>"
-python3 ~/skills/bin/validate-skill-tree.py --root ~/skills
-~/skills/bin/update-skills-map.sh
-~/skills/bin/sync.sh all
-cd ~/skills && git add <name>/ skills.lock.json site/installed-skills.json && git commit -m "Add <name>: <purpose>"
-```
+A fresh agent session may be needed to reload its available-skills catalog.
+Report the destination, sync result, and any paused state accurately.

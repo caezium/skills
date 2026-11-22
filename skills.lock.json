@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-08-24T00:00:00Z",
+  "generatedAt": "2026-11-22T09:27:31Z",
   "canonicalRepo": {
     "repo": "caezium/skills",
     "url": "https://github.com/caezium/skills.git",
@@ -1441,13 +1441,13 @@
       "sourceTree": "494e8962b7321ae04efff63c5876ebf4531b56cc",
       "content": {
         "kind": "sha256",
-        "value": "039ec9456a73b3ed9318c621442b7ba4e6b48c478238f21c3eae78392101685b",
+        "value": "a8e2a0f17177bdd188fbd5c978f90842983aa033f11d9afa713e29405de14b9a",
         "basis": "integration-target-content"
       },
       "localOverlays": [],
       "updatePolicy": "personal-repo",
-      "lastCheckedAt": "2026-08-24T00:00:00Z",
-      "notes": "Henry-specific reviewed installation workflow."
+      "lastCheckedAt": "2026-11-22T09:27:31Z",
+      "notes": "Private-default installation, explicit publication, and automatic sharing of completed changes."
     },
     {
       "name": "interrogate",

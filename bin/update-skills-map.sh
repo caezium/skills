@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Refresh the full-machine skills snapshot and verify the generated site.
+# Refresh the approved public skills snapshot and verify the generated site.
 #
 # Usage: bin/update-skills-map.sh
 

@@ -1,10 +1,10 @@
 ---
-description: Refresh and validate the installed-skills HTML map without committing or pushing it.
+description: Refresh and validate the approved public skills HTML map without committing or pushing it.
 ---
 
 # Update Skills Map
 
-Refresh the full-machine installed-skills snapshot and validate the generated
+Refresh the approved public inventory snapshot and validate the generated
 site:
 
 ```sh
