@@ -398,8 +398,7 @@ class Skills:
                         item["content"]["value"] = module("hash_skill", "hash-skill-tree.py").digest_tree(repo / name)
                         item["lastCheckedAt"] = datetime.now(timezone.utc).isoformat()
                 write_json(repo / "skills.lock.json", lock)
-                run("node", repo / "site/snapshot.mjs")
-                run("npm", "--prefix", repo / "site", "run", "check", timeout=90)
+                run("bash", repo / "bin/update-skills-map.sh", timeout=120)
             changed = dirty_paths(repo)
             if not changed:
                 return "nothing to commit"
