@@ -146,6 +146,9 @@ class SyncTest(unittest.TestCase):
         self.skills.link()
         self.assertTrue((self.public / "vault/local.private.md").is_symlink())
         self.assertEqual((self.public / "vault/local.private.md").resolve(), overlay)
+        self.skills.finish("vault", "Update private configuration", overlay=True)
+        ctl.sync_repo(self.b)
+        self.assertEqual((self.b / "overlays/vault/local.private.md").read_text(), "private configuration")
 
     def test_symlink_in_package_rejected(self):
         source = package(self.root / "source", "another")
@@ -192,6 +195,8 @@ class SyncTest(unittest.TestCase):
         record = ctl.read_json(ctl.metadata(self.a, "private-upstream"))
         self.assertTrue((self.skills.cache_path(record) / "SKILL.md").exists())
         self.assertNotIn("private-upstream", self.skills.publication()["skills"])
+        with self.assertRaisesRegex(ctl.Paused, "private owner"):
+            self.skills.install(self.skills.cache_path(record))
 
     def test_publish_requires_explicit_approval(self):
         with self.assertRaisesRegex(ctl.Paused, "explicit user approval"):

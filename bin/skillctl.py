@@ -350,6 +350,8 @@ class Skills:
             raise Paused("folder and frontmatter name must match; rename in a staging directory first")
         if not (self.private / ".git").exists():
             raise Paused("clone the private repository first")
+        if metadata(self.private, name).exists():
+            raise Paused("skill already has a private owner; review an update instead of replacing its provenance")
         if (self.public / name).exists() and not customize:
             raise Paused("public name already exists; use customize for a private override")
         copy_package(source, self.private / name)
