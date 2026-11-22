@@ -90,6 +90,8 @@ def main() -> int:
 
     label = args.backup_label or datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     backup_root = target_home / ".skill-backups" / f"machine-config-{label}"
+    backup_root.mkdir(parents=True, exist_ok=True, mode=0o700)
+    backup_root.chmod(0o700)
     if settings_path.exists():
         destination = backup_root / ".claude" / "settings.json"
         destination.parent.mkdir(parents=True, exist_ok=True)
