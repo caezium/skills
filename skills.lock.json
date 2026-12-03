@@ -236,7 +236,7 @@
       "branch": "main",
       "pinnedCommit": "398127736bd4ba42d767b1419fee1a927508370b",
       "pinBasis": "audited-remote-snapshot",
-      "lastCheckedAt": "2026-12-03T11:25:51.737210+00:00"
+      "lastCheckedAt": "2026-12-03T11:26:04.366272+00:00"
     }
   },
   "skills": [
@@ -1484,18 +1484,18 @@
       "name": "json-canvas",
       "state": "active",
       "kind": "vendored",
-      "sourceId": "obsidian-skills",
-      "sourcePath": "skills/json-canvas",
-      "sourceTree": "9df7971db7ffebf96f2a207840b9f4765aa11b04",
+      "sourceId": "obsidian-skills-1.2.0",
+      "sourcePath": "plugins/obsidian/skills/json-canvas",
+      "sourceTree": "d12c019d3e0601518a6c0d0cd3fe03f85d44e5b0",
       "content": {
         "kind": "sha256",
-        "value": "b5b93848881b86b74e645dd51250994d58e78eb480cbccc6a72ef053996fd24d",
+        "value": "f7b3916ff758bf451f40ca323ec65130ab2113e7fd52f7074f26f20601976d92",
         "basis": "integration-target-content"
       },
       "localOverlays": [],
       "updatePolicy": "reviewed-source-update",
-      "lastCheckedAt": "2026-08-24T00:00:00Z",
-      "notes": "Current kepano/obsidian-skills package."
+      "lastCheckedAt": "2026-12-03T11:26:10.850677+00:00",
+      "notes": "Official obsidianmd/obsidian-skills 1.2.0 package."
     },
     {
       "name": "kaggle-grind",
