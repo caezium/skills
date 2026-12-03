@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T13:13:10.482Z",
+  "updatedAt": "2026-12-03T13:13:29.208Z",
   "skills": [
     {
       "name": "1-1-prep",
@@ -997,6 +997,14 @@
     {
       "name": "obsidian-convert",
       "description": "Convert source files (PDFs, DOCX, image-only PDFs) into Obsidian-flavored markdown notes that preserve the original content **verbatim** while applying proper Obsidian styling — YAML frontmatter with tags/aliases, callouts, LaTeX math, footnotes, wikilinks, and tables. Use this skill whenever the user wants to convert, transcribe, extract, rebuild, \"turn into a note\", or \"make an Obsidian version\" of a PDF / source document, even if they don't explicitly say \"Obsidian\". Also use it when the user mentions textbook chapters, lecture slides, exam papers, formula sheets, definition lists, or revision materials that need to become markdown notes in their vault. Triggers on phrases like \"convert this PDF\", \"make me a note from\", \"transcribe this into markdown\", \"rebuild this as markdown\", \"extract verbatim\", \"turn this into a study note\", or when the user points at a `.pdf`/`.docx` in their vault and asks to do something with the contents.",
+      "sources": [
+        "personal"
+      ],
+      "copies": 1
+    },
+    {
+      "name": "obsidian-headless",
+      "description": "Sync and publish Obsidian vaults from the command line with Obsidian Headless (`ob`), without the desktop app. Use when the user wants to set up or run Obsidian Sync or Obsidian Publish on a server, in CI, or from a terminal, or change a vault's Sync or Publish settings.",
       "sources": [
         "personal"
       ],

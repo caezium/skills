@@ -236,7 +236,7 @@
       "branch": "main",
       "pinnedCommit": "398127736bd4ba42d767b1419fee1a927508370b",
       "pinBasis": "audited-remote-snapshot",
-      "lastCheckedAt": "2026-12-03T13:13:05.607684+00:00"
+      "lastCheckedAt": "2026-12-03T13:13:19.933572+00:00"
     },
     "modern-web-guidance": {
       "kind": "git",
@@ -1796,6 +1796,23 @@
       "updatePolicy": "personal-repo",
       "lastCheckedAt": "2026-08-20T00:00:00Z",
       "notes": "Authored in personal repo for Henry's conversion workflow"
+    },
+    {
+      "name": "obsidian-headless",
+      "state": "active",
+      "kind": "vendored",
+      "sourceId": "obsidian-skills-1.2.0",
+      "sourcePath": "plugins/obsidian/skills/obsidian-headless",
+      "sourceTree": "1ae72d0c18d0545dd3c6e0af2bc6416ae51f458e",
+      "content": {
+        "kind": "sha256",
+        "value": "8fb4fc477943fae61028c21fdce4f8ef02baca1a7096856314ecf52f3db1d154",
+        "basis": "integration-target-content"
+      },
+      "localOverlays": [],
+      "updatePolicy": "reviewed-source-update",
+      "lastCheckedAt": "2026-12-03T13:13:28.710294+00:00",
+      "notes": "Official obsidianmd/obsidian-skills 1.2.0 package."
     },
     {
       "name": "obsidian-markdown",

@@ -928,6 +928,18 @@
         "path": "plugins/obsidian/skills/knap",
         "branch": "main"
       }
+    },
+    "obsidian-headless": {
+      "basis": "verified-public-upstream",
+      "files": {
+        "SKILL.md": "8baf2318c12a085e260684ccb4f95012d7d8217f677188f58b1de22f31db4754"
+      },
+      "upstream": {
+        "repository": "obsidianmd/obsidian-skills",
+        "commit": "398127736bd4ba42d767b1419fee1a927508370b",
+        "path": "plugins/obsidian/skills/obsidian-headless",
+        "branch": "main"
+      }
     }
   },
   "external": [
