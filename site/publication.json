@@ -891,6 +891,18 @@
         "SKILL.md": "551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a",
         "SKILL-MECHANICS.md": "c768e6307c7c10728c401c213f2c4ba71c542127eeb7ad2956aabd15a0fa0059"
       }
+    },
+    "modern-web-guidance": {
+      "basis": "verified-public-upstream",
+      "files": {
+        "SKILL.md": "37d68a514c25066840299356e5857b750bec3cc27c0cf57dbe88369b051b573e"
+      },
+      "upstream": {
+        "repository": "GoogleChrome/modern-web-guidance",
+        "commit": "4dd968349e54ca45a05dd5c818fb035c9054b022",
+        "path": "skills/modern-web-guidance",
+        "branch": "main"
+      }
     }
   },
   "external": [

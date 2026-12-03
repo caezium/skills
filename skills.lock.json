@@ -237,6 +237,16 @@
       "pinnedCommit": "398127736bd4ba42d767b1419fee1a927508370b",
       "pinBasis": "audited-remote-snapshot",
       "lastCheckedAt": "2026-12-03T11:26:46.678291+00:00"
+    },
+    "modern-web-guidance": {
+      "kind": "git",
+      "label": "Modern Web Guidance",
+      "repo": "GoogleChrome/modern-web-guidance",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance",
+      "branch": "main",
+      "pinnedCommit": "4dd968349e54ca45a05dd5c818fb035c9054b022",
+      "pinBasis": "audited-remote-snapshot",
+      "lastCheckedAt": "2026-12-03T13:12:29.309012+00:00"
     }
   },
   "skills": [
@@ -1640,6 +1650,23 @@
       "updatePolicy": "reviewed-source-update",
       "lastCheckedAt": "2026-08-20T00:00:00Z",
       "notes": "Canonical directory renamed from minimalist-skill to match SKILL.md frontmatter."
+    },
+    {
+      "name": "modern-web-guidance",
+      "state": "active",
+      "kind": "vendored",
+      "sourceId": "modern-web-guidance",
+      "sourcePath": "skills/modern-web-guidance",
+      "sourceTree": "2bafd62db079eae1a4b6c34d0af4f9c3490266a2",
+      "content": {
+        "kind": "sha256",
+        "value": "8b3174562e5a88ec25bc9537d0b634b7cdb7999b7b1254c4cb8a9456afdaf1a2",
+        "basis": "integration-target-content"
+      },
+      "localOverlays": [],
+      "updatePolicy": "reviewed-source-update",
+      "lastCheckedAt": "2026-12-03T13:12:36.302601+00:00",
+      "notes": "Unmodified v1.0.0 skill and bundled guides from GoogleChrome/modern-web-guidance. Search and retrieval use the upstream modern-web-guidance npm CLI. License and guide attribution retained in licenses/MODERN-WEB-GUIDANCE.txt."
     },
     {
       "name": "monday",
