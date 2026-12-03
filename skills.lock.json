@@ -236,7 +236,7 @@
       "branch": "main",
       "pinnedCommit": "398127736bd4ba42d767b1419fee1a927508370b",
       "pinBasis": "audited-remote-snapshot",
-      "lastCheckedAt": "2026-12-03T11:26:20.928690+00:00"
+      "lastCheckedAt": "2026-12-03T11:26:34.500402+00:00"
     }
   },
   "skills": [
@@ -1713,18 +1713,18 @@
       "name": "obsidian-cli",
       "state": "active",
       "kind": "vendored",
-      "sourceId": "obsidian-skills",
-      "sourcePath": "skills/obsidian-cli",
-      "sourceTree": "96254a554e480359de7b685571876f2e7f9ba57d",
+      "sourceId": "obsidian-skills-1.2.0",
+      "sourcePath": "plugins/obsidian/skills/obsidian-cli",
+      "sourceTree": "7895d744e94b22beeac2174a3fbe0835420f3697",
       "content": {
         "kind": "sha256",
-        "value": "f66b8096437da10758fd149bce90674bc14d86eac60c18321b20c250c07b353f",
+        "value": "e5a22a7db5fdb56d0f53b160704a868ac5b1f1457d926527ea4ed64704d27ac6",
         "basis": "integration-target-content"
       },
       "localOverlays": [],
       "updatePolicy": "reviewed-source-update",
-      "lastCheckedAt": "2026-08-24T00:00:00Z",
-      "notes": "Current kepano/obsidian-skills package."
+      "lastCheckedAt": "2026-12-03T11:26:38.081722+00:00",
+      "notes": "Official obsidianmd/obsidian-skills 1.2.0 package."
     },
     {
       "name": "obsidian-convert",
