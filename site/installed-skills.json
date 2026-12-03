@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T13:12:36.815Z",
+  "updatedAt": "2026-12-03T13:12:54.011Z",
   "skills": [
     {
       "name": "1-1-prep",
@@ -1296,6 +1296,14 @@
       "description": "Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path.",
       "sources": [
         "codex"
+      ],
+      "copies": 1
+    },
+    {
+      "name": "socratic-tutor",
+      "description": "Structured Socratic tutoring when the user explicitly asks to be taught, quizzed, or drilled to mastery on a topic: diagnostic placement, a skill map with levels 0-5, spaced review, and a final assessment. Trigger phrases: 'teach me', 'tutor me', 'quiz me', 'drill me', 'help me master'. Not for one-off 'explain X' or 'what is X' questions.",
+      "sources": [
+        "personal"
       ],
       "copies": 1
     },

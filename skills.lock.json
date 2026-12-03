@@ -247,6 +247,16 @@
       "pinnedCommit": "4dd968349e54ca45a05dd5c818fb035c9054b022",
       "pinBasis": "audited-remote-snapshot",
       "lastCheckedAt": "2026-12-03T13:12:29.309012+00:00"
+    },
+    "janestreet": {
+      "kind": "git",
+      "label": "Jane Street agent skills",
+      "repo": "janestreet/agent_skills",
+      "url": "https://github.com/janestreet/agent_skills.git",
+      "branch": "master",
+      "pinnedCommit": "469868f4489cbdbe178c775a0af05bb6bef63689",
+      "pinBasis": "audited-remote-snapshot",
+      "lastCheckedAt": "2026-12-03T13:12:48.502741+00:00"
     }
   },
   "skills": [
@@ -2450,6 +2460,25 @@
       "replacedBy": [
         "anthropic-skill-creator"
       ]
+    },
+    {
+      "name": "socratic-tutor",
+      "state": "active",
+      "kind": "vendored-overlay",
+      "sourceId": "janestreet",
+      "sourcePath": "socratic-tutor",
+      "sourceTree": "13f2666c7b404ce5a0a4b93a3613b99e415a48bc",
+      "content": {
+        "kind": "sha256",
+        "value": "501bc563937c4d60bedf7e5dbbfb0feafcad6653fdc1ea522abc7db0d740b6e8",
+        "basis": "integration-target-content"
+      },
+      "localOverlays": [
+        "Include the upstream repository LICENSE.md in the vendored skill package."
+      ],
+      "updatePolicy": "reviewed-overlay-rebase",
+      "lastCheckedAt": "2026-12-03T13:12:53.666234+00:00",
+      "notes": "Upstream SKILL.md is unchanged. Structured Socratic tutoring with diagnostic placement, a skill map, spaced review, and a final assessment."
     },
     {
       "name": "soft-skill",

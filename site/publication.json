@@ -903,6 +903,19 @@
         "path": "skills/modern-web-guidance",
         "branch": "main"
       }
+    },
+    "socratic-tutor": {
+      "basis": "verified-public-upstream",
+      "files": {
+        "SKILL.md": "9190b68440ad99be4d865c63b87939f23a362efac0776c5a67c93d1498bb5e37",
+        "LICENSE.md": "92cd3e89e1331afd684eef3d4e98c3e53259f572cc57667b63da223f61ecbc84"
+      },
+      "upstream": {
+        "repository": "janestreet/agent_skills",
+        "commit": "469868f4489cbdbe178c775a0af05bb6bef63689",
+        "path": "socratic-tutor",
+        "branch": "master"
+      }
     }
   },
   "external": [
