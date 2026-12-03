@@ -227,6 +227,16 @@
       "pinnedCommit": "4c6a97d15aa5e023538c3cb06b5192f241dd451d",
       "pinBasis": "audited-remote-snapshot",
       "lastCheckedAt": "2026-08-24T00:00:00Z"
+    },
+    "obsidian-skills-1.2.0": {
+      "kind": "git",
+      "label": "obsidianmd/obsidian-skills",
+      "repo": "obsidianmd/obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills.git",
+      "branch": "main",
+      "pinnedCommit": "398127736bd4ba42d767b1419fee1a927508370b",
+      "pinBasis": "audited-remote-snapshot",
+      "lastCheckedAt": "2026-12-03T11:25:51.737210+00:00"
     }
   },
   "skills": [
@@ -795,18 +805,18 @@
       "name": "defuddle",
       "state": "active",
       "kind": "vendored",
-      "sourceId": "obsidian-skills",
-      "sourcePath": "skills/defuddle",
-      "sourceTree": "db0b775af7e7d603f59fa2b67bdef615baf1a48f",
+      "sourceId": "obsidian-skills-1.2.0",
+      "sourcePath": "plugins/obsidian/skills/defuddle",
+      "sourceTree": "69e781a19e8807f5d037723f1f994cfbe19573ff",
       "content": {
         "kind": "sha256",
-        "value": "6a9e6252bcfce7a79c8a185937a3f89cf260b69fde9fc56324fae3a98e512af4",
+        "value": "5e9a9ab55768a0c62ec09be2f4c7ef93914eb957e027b7710c6fd8543a8aca08",
         "basis": "integration-target-content"
       },
       "localOverlays": [],
       "updatePolicy": "reviewed-source-update",
-      "lastCheckedAt": "2026-08-24T00:00:00Z",
-      "notes": "Current kepano/obsidian-skills package."
+      "lastCheckedAt": "2026-12-03T11:25:55.277331+00:00",
+      "notes": "Official obsidianmd/obsidian-skills 1.2.0 package."
     },
     {
       "name": "design-an-interface",
