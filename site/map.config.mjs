@@ -57,6 +57,7 @@ export const CATEGORIES = [
       "improve-codebase-architecture",
       "prune",
       "web-perf",
+      "modern-web-guidance",
       "vue-best-practices",
       "vue-pinia-best-practices",
       "vue-router-best-practices",

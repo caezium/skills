@@ -119,6 +119,7 @@ commands. Merely installing or modifying a skill never approves publication.
 
 ### Frontend Best Practices
 
+- **modern-web-guidance** — Google Chrome's modern web platform guidance, with searchable patterns for browser APIs, CSS, accessibility, performance, and compatible fallbacks.
 - **vue-best-practices** — Current Vue 3 composition, reactivity, component, animation, and performance guidance.
 - **vue-pinia-best-practices** — Current Pinia store and reactivity guidance; replaces `pinia-best-practices`.
 - **vue-router-best-practices**, **vue-testing-best-practices**, **vue-debug-guides**, **vue-jsx-best-practices**, **vue-options-api-best-practices**, and **create-adaptable-composable** — Focused Vue package guidance loaded only when relevant.
@@ -170,8 +171,11 @@ From [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) and [VoltAg
 - **writing-for-agents** — Write briefs, pointer docs, acceptance contracts, and context that independent agents can execute reliably.
 - **technical-writing** — Apply a user-invoked Diátaxis and sentence-clarity pass to technical documents.
 - **teach** — Maintain a stateful teaching workspace with short lessons, references, and learning records.
+- **socratic-tutor** — Jane Street's Socratic tutoring workflow with diagnostic placement, a skill map, spaced review, and a final assessment.
 - **obsidian-vault** — Search, create, and manage notes in an Obsidian vault.
 - **obsidian-cli** — Interact with Obsidian vaults via the CLI; also plugin/theme development and debugging.
+- **obsidian-headless** — Sync and publish Obsidian vaults from the command line without the desktop app.
+- **knap** — Render Markdown templates from JSON or CSV data, including batch note generation.
 - **obsidian-markdown** — Author Obsidian Flavored Markdown: wikilinks, embeds, callouts, properties.
 - **obsidian-bases** — Create and edit Obsidian Bases (.base) with views, filters, formulas, and summaries.
 - **obsidian-convert** — Convert PDFs/DOCX into Obsidian markdown notes, preserving content verbatim.
