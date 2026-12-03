@@ -236,7 +236,7 @@
       "branch": "main",
       "pinnedCommit": "398127736bd4ba42d767b1419fee1a927508370b",
       "pinBasis": "audited-remote-snapshot",
-      "lastCheckedAt": "2026-12-03T11:26:34.500402+00:00"
+      "lastCheckedAt": "2026-12-03T11:26:46.678291+00:00"
     }
   },
   "skills": [
@@ -1747,18 +1747,18 @@
       "name": "obsidian-markdown",
       "state": "active",
       "kind": "vendored",
-      "sourceId": "obsidian-skills",
-      "sourcePath": "skills/obsidian-markdown",
-      "sourceTree": "4723197c6dc59abc29819da87863b1ac20b96095",
+      "sourceId": "obsidian-skills-1.2.0",
+      "sourcePath": "plugins/obsidian/skills/obsidian-markdown",
+      "sourceTree": "9b92de4889980e903edfa2865f3401d08d782c3e",
       "content": {
         "kind": "sha256",
-        "value": "2dbea40aaf6544cfd83710690bd24fb2b63da0ef9ba7b840da57634f68992132",
+        "value": "c301740ed6ebdddfd8aaff08a0fc730f4fe6c686da81e67f53ab073f7d0d4d31",
         "basis": "integration-target-content"
       },
       "localOverlays": [],
       "updatePolicy": "reviewed-source-update",
-      "lastCheckedAt": "2026-08-24T00:00:00Z",
-      "notes": "Current kepano/obsidian-skills package."
+      "lastCheckedAt": "2026-12-03T11:26:50.370617+00:00",
+      "notes": "Official obsidianmd/obsidian-skills 1.2.0 package."
     },
     {
       "name": "obsidian-vault",
