@@ -2684,12 +2684,12 @@
       "sourceTree": null,
       "content": {
         "kind": "sha256",
-        "value": "32a219d4a9d01d6c483c0576131f323fabeba7e7d5ace94331db2ed85e5d654e",
+        "value": "68aad240bbc0fc3fd6ff2d6b5c10a65e9ec0cff6b140864e30116610a17ba4c7",
         "basis": "integration-target-content"
       },
       "localOverlays": [],
       "updatePolicy": "managed-upstream",
-      "lastCheckedAt": "2026-08-20T00:00:00Z",
+      "lastCheckedAt": "2026-12-03T11:25:08.483860+00:00",
       "notes": "Installer marker exists but no source commit/version is retained"
     },
     {

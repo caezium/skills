@@ -747,8 +747,8 @@
     "tldraw-offline": {
       "basis": "existing-public",
       "files": {
-        "SKILL.md": "e4ce14e46a31b7f6ab9ca27370fecec8409123973f583e52e42900d29d87605d",
-        "README.md": "325c7d974f044e26e87b8828bdcf367b963b9a56373aad85784534da80bdf47a"
+        "SKILL.md": "29b481d24fc1aa12e037918cb90c2ea9b5fcd78083918e17cfa2a79bc0706382",
+        "README.md": "e343f053925bfa678bcf876c484a27cc39af628d7134c01d0367f26195dca612"
       }
     },
     "to-spec": {

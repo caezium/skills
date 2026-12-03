@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-22T09:27:31.532Z",
+  "updatedAt": "2026-12-03T11:25:08.894Z",
   "skills": [
     {
       "name": "1-1-prep",
@@ -1389,7 +1389,7 @@
     },
     {
       "name": "tldraw-offline",
-      "description": "Operate the user's tldraw offline canvas app, including open .tldraw or .tldr files. Use whenever a task involves inspecting, editing, arranging, connecting, linting, or scripting a tldraw Desktop canvas.",
+      "description": "Operate the user's tldraw office (formerly tldraw offline) canvas app, including open .tldraw or .tldr files. Use whenever a task involves inspecting, editing, arranging, connecting, linting, or scripting a tldraw Desktop canvas.",
       "sources": [
         "personal"
       ],

@@ -7,4 +7,4 @@ The shared skill is installed at:
 ~/skills/tldraw-offline/SKILL.md
 ```
 
-Agents should read that file before touching open tldraw Desktop canvases. Vendor-specific copies or pointers may also be installed under `~/.codex`, `~/.claude`, `~/.cursor`, and `~/.gemini` (Gemini CLI and Antigravity).
+Agents should read that file before touching open tldraw Desktop canvases. Vendor-specific copies or pointers may also be installed under `~/.codex`, `~/.claude`, `~/.cursor`, `~/.gemini` (Gemini CLI and Antigravity), and `~/.pi/agent`.
