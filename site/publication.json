@@ -916,6 +916,18 @@
         "path": "socratic-tutor",
         "branch": "master"
       }
+    },
+    "knap": {
+      "basis": "verified-public-upstream",
+      "files": {
+        "SKILL.md": "252d2146d9acc76e1b184bd75e4212a3eae3a8b2a77ad8c578b1d8d6a813e22a"
+      },
+      "upstream": {
+        "repository": "obsidianmd/obsidian-skills",
+        "commit": "398127736bd4ba42d767b1419fee1a927508370b",
+        "path": "plugins/obsidian/skills/knap",
+        "branch": "main"
+      }
     }
   },
   "external": [

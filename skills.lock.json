@@ -236,7 +236,7 @@
       "branch": "main",
       "pinnedCommit": "398127736bd4ba42d767b1419fee1a927508370b",
       "pinBasis": "audited-remote-snapshot",
-      "lastCheckedAt": "2026-12-03T11:26:46.678291+00:00"
+      "lastCheckedAt": "2026-12-03T13:13:05.607684+00:00"
     },
     "modern-web-guidance": {
       "kind": "git",
@@ -1533,6 +1533,23 @@
       "updatePolicy": "personal-repo",
       "lastCheckedAt": "2026-08-20T00:00:00Z",
       "notes": "Promoted into the canonical cross-harness repository during the 2026-08-20 remediation."
+    },
+    {
+      "name": "knap",
+      "state": "active",
+      "kind": "vendored",
+      "sourceId": "obsidian-skills-1.2.0",
+      "sourcePath": "plugins/obsidian/skills/knap",
+      "sourceTree": "69479d0ca78c2b3290a16492d5fd04fddd8f239a",
+      "content": {
+        "kind": "sha256",
+        "value": "19522eeac16d0e4a5d06609a048a3e45fb3d5b68e4aa7691b77e6162405ad3bf",
+        "basis": "integration-target-content"
+      },
+      "localOverlays": [],
+      "updatePolicy": "reviewed-source-update",
+      "lastCheckedAt": "2026-12-03T13:13:10.233152+00:00",
+      "notes": "Official obsidianmd/obsidian-skills 1.2.0 package."
     },
     {
       "name": "last30days",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T13:12:54.011Z",
+  "updatedAt": "2026-12-03T13:13:10.482Z",
   "skills": [
     {
       "name": "1-1-prep",
@@ -645,6 +645,14 @@
     {
       "name": "kaggle-grind",
       "description": "Autonomous, disciplined Kaggle competition workflow — the loop that took Playground S6E6 to 19th/2742 (top 0.7%). Use when working a Kaggle competition (Playground/tabular especially): building a model zoo, stacking, deciding what to submit, choosing final submissions, or reacting to a public leaderboard that looks suspiciously high. Encodes the hard-won rules: trust CV not a flip-farmable public LB, hunt and stack genuine public OOF corpora, gate every candidate on the statistical noise floor, hedge two genuine decorrelated finals (never a flip), verify finals every pass, and run a resume-surviving scheduled loop. Triggers: \"kaggle\", \"leaderboard\", \"OOF\", \"stack\", \"which submission\", \"final selection\", \"the LB shuffled\", \"public score\", \"should I submit\".",
+      "sources": [
+        "personal"
+      ],
+      "copies": 1
+    },
+    {
+      "name": "knap",
+      "description": "Render Markdown from templates and structured data using Knap CLI. Use when the user asks to apply a Knap template, turn JSON or CSV data into notes, batch-generate Markdown files, or format Defuddle output into a note.",
       "sources": [
         "personal"
       ],
